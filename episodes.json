@@ -1,5 +1,996 @@
 [
   {
+    "number": 78,
+    "theme": "错题薄弱项专题⑨：Part 1 照片 · Part 3/4 两组 · Part 5 十一题 · Part 7 重做（Test 1）",
+    "date": "2026-11-29",
+    "duration_sec": 3285.9,
+    "segments": [
+      {
+        "title": "1. Part 1 照片题（Test 1 Q3 · Q4）",
+        "start": 0.0,
+        "length": 379.77
+      },
+      {
+        "title": "2. Part 3/4 错题精讲（Test 1 Q56–58 · Q77–79 · 逐句精听）",
+        "start": 379.77,
+        "length": 1081.14
+      },
+      {
+        "title": "3. Part 5 错题复习（Test 1 十一题）",
+        "start": 1460.91,
+        "length": 1011.2
+      },
+      {
+        "title": "4. Part 7 重做（Test 1 Q149–150 通知）",
+        "start": 2472.1,
+        "length": 349.05
+      },
+      {
+        "title": "5. 本期 25 词总复习 · 拼读",
+        "start": 2821.16,
+        "length": 464.71
+      }
+    ],
+    "highlight_words": [
+      {
+        "word": "evaluate",
+        "zh": "评估；评价"
+      },
+      {
+        "word": "retire",
+        "zh": "退休；引退"
+      },
+      {
+        "word": "ensure",
+        "zh": "确保"
+      },
+      {
+        "word": "collective",
+        "zh": "集体的；共同的"
+      },
+      {
+        "word": "activate",
+        "zh": "开通；激活；启动"
+      }
+    ],
+    "review_words": [
+      {
+        "word": "D. herself.",
+        "zh": "Test 1 第101题。Known for ------- outdoor sculptures, Irina Reyes also creates artwork on paper。空格"
+      },
+      {
+        "word": "sculpture",
+        "zh": "意思是：雕塑；雕刻作品"
+      },
+      {
+        "word": "D. both.",
+        "zh": "Test 1 第102题。空格前面是 Dr. Ko；“高医生”；后面是 his partners；“他的合伙人们”；再后面是谓"
+      },
+      {
+        "word": "rehabilitative",
+        "zh": "意思是：康复的；复健的"
+      },
+      {
+        "word": "D. itemized.",
+        "zh": "Test 1 第104题。空格前面是冠词 an；冠词后面要名词；而且 an 只能接单数；所以选A item。这个名词同"
+      },
+      {
+        "word": "receipt",
+        "zh": "意思是：收据；收到"
+      },
+      {
+        "word": "D. helpful.",
+        "zh": "Test 1 第109题。The Blainesville Downtown Amphitheater hosts many events that are ------- with the"
+      },
+      {
+        "word": "amphitheater",
+        "zh": "意思是：露天剧场；圆形剧场"
+      },
+      {
+        "word": "D. as if.",
+        "zh": "Test 1 第111题；成对连词。New residents should contact the Ewing Water Department；“新住户应"
+      },
+      {
+        "word": "activate",
+        "zh": "意思是：开通；激活；启动"
+      },
+      {
+        "word": "D. must be submitted.",
+        "zh": "Test 1 第112题。主语是 Applications for the software engineer position；“软件工程师职位的申请”"
+      },
+      {
+        "word": "D. extending.",
+        "zh": "Test 1 第115题；形容词位的进阶版：分词当形容词。空格在冠词 an 和名词 break 中间；要形容词；可是"
+      },
+      {
+        "word": "D. resides.",
+        "zh": "Test 1 第117题。Quailux Depot has the right facilities for all your ------- storage needs at affordable"
+      },
+      {
+        "word": "residential",
+        "zh": "意思是：住宅的；居住的"
+      },
+      {
+        "word": "affordable",
+        "zh": "意思是：负担得起的；价格实惠的"
+      },
+      {
+        "word": "D. deeply.",
+        "zh": "Test 1 第120题。Mr. Bajaj, a robotics expert, ------- provides consultation services to companies"
+      },
+      {
+        "word": "consultation",
+        "zh": "意思是：咨询；顾问服务；磋商"
+      },
+      {
+        "word": "D. collectively.",
+        "zh": "Test 1 第121题。空格夹在冠词 a 和名词 decision 中间；修饰名词要用形容词；选C collective；“集体"
+      },
+      {
+        "word": "collective",
+        "zh": "意思是：集体的；共同的"
+      },
+      {
+        "word": "D. once.",
+        "zh": "Test 1 第124题。The contract will be awarded；“合同将会授予”；空格后面是 all required"
+      },
+      {
+        "word": "D. Prepare some decorations",
+        "zh": "第149题；Bolano 为什么给 Kiyoti 活动策划公司的员工提供午餐？第一段说；Bolano 是我们最受欢迎的"
+      },
+      {
+        "word": "collaboration",
+        "zh": "意思是：合作；协作"
+      },
+      {
+        "word": "appreciation",
+        "zh": "意思是：感谢；欣赏"
+      },
+      {
+        "word": "signature",
+        "zh": "意思是：签名"
+      },
+      {
+        "word": "circulate",
+        "zh": "意思是：传阅；流通；循环"
+      },
+      {
+        "word": "stack",
+        "zh": "堆叠；一摞"
+      },
+      {
+        "word": "wipe off",
+        "zh": "擦掉；擦干净"
+      },
+      {
+        "word": "ladder",
+        "zh": "梯子"
+      },
+      {
+        "word": "cast",
+        "zh": "石膏；演员阵容；投、扔"
+      },
+      {
+        "word": "resume",
+        "zh": "恢复；重新开始"
+      },
+      {
+        "word": "pull up",
+        "zh": "调出；资料；；把车停下"
+      },
+      {
+        "word": "evaluate",
+        "zh": "评估；评价"
+      },
+      {
+        "word": "retire",
+        "zh": "退休；引退"
+      },
+      {
+        "word": "implement",
+        "zh": "实施；执行"
+      },
+      {
+        "word": "anniversary",
+        "zh": "周年纪念"
+      },
+      {
+        "word": "ensure",
+        "zh": "确保"
+      },
+      {
+        "word": "award",
+        "zh": "奖；奖项；授予"
+      },
+      {
+        "word": "sculpture",
+        "zh": "雕塑；雕刻作品"
+      },
+      {
+        "word": "rehabilitative",
+        "zh": "康复的；复健的"
+      },
+      {
+        "word": "receipt",
+        "zh": "收据；收到"
+      },
+      {
+        "word": "amphitheater",
+        "zh": "露天剧场；圆形剧场"
+      },
+      {
+        "word": "activate",
+        "zh": "开通；激活；启动"
+      },
+      {
+        "word": "residential",
+        "zh": "住宅的；居住的"
+      },
+      {
+        "word": "affordable",
+        "zh": "负担得起的；价格实惠的"
+      },
+      {
+        "word": "consultation",
+        "zh": "咨询；顾问服务；磋商"
+      },
+      {
+        "word": "collective",
+        "zh": "集体的；共同的"
+      },
+      {
+        "word": "collaboration",
+        "zh": "合作；协作"
+      },
+      {
+        "word": "appreciation",
+        "zh": "感谢；欣赏"
+      },
+      {
+        "word": "signature",
+        "zh": "签名"
+      },
+      {
+        "word": "circulate",
+        "zh": "传阅；流通；循环"
+      }
+    ],
+    "video": "https://zixuniaowu.github.io/toeic800-media5/ep78.mp4",
+    "script_pdf": "media/ep78_script.pdf",
+    "source_video": "ep78.mp4",
+    "languages": {
+      "zh": {
+        "label": "中文版",
+        "page": "ep78.html",
+        "video": "https://zixuniaowu.github.io/toeic800-media5/ep78.mp4",
+        "script_pdf": "media/ep78_script.pdf",
+        "duration_sec": 3285.9,
+        "theme": "错题薄弱项专题⑨：Part 1 照片 · Part 3/4 两组 · Part 5 十一题 · Part 7 重做（Test 1）",
+        "segments": [
+          {
+            "title": "1. Part 1 照片题（Test 1 Q3 · Q4）",
+            "start": 0.0,
+            "length": 379.77
+          },
+          {
+            "title": "2. Part 3/4 错题精讲（Test 1 Q56–58 · Q77–79 · 逐句精听）",
+            "start": 379.77,
+            "length": 1081.14
+          },
+          {
+            "title": "3. Part 5 错题复习（Test 1 十一题）",
+            "start": 1460.91,
+            "length": 1011.2
+          },
+          {
+            "title": "4. Part 7 重做（Test 1 Q149–150 通知）",
+            "start": 2472.1,
+            "length": 349.05
+          },
+          {
+            "title": "5. 本期 25 词总复习 · 拼读",
+            "start": 2821.16,
+            "length": 464.71
+          }
+        ],
+        "has_words": true
+      },
+      "ja": {
+        "label": "日本語版",
+        "page": "ep78ja.html",
+        "video": "https://zixuniaowu.github.io/toeic800-media5/ep78ja.mp4",
+        "script_pdf": "media/ep78ja_script.pdf",
+        "duration_sec": 4181.6,
+        "theme": "苦手分野特集⑨：Part 1 写真 · Part 3/4 の2セット · Part 5 の11問 · Part 7 のやり直し（Test 1）",
+        "segments": [
+          {
+            "title": "1. Part 1 写真問題（Test 1 Q3 · Q4）",
+            "start": 0.0,
+            "length": 505.27
+          },
+          {
+            "title": "2. Part 3/4 間違い直し（Test 1 Q56–58 · Q77–79 · 1文ずつ精聴）",
+            "start": 505.27,
+            "length": 1434.37
+          },
+          {
+            "title": "3. Part 5 間違い復習（Test 1 の11問）",
+            "start": 1939.64,
+            "length": 1265.16
+          },
+          {
+            "title": "4. Part 7 やり直し（Test 1 Q149–150 お知らせ）",
+            "start": 3204.8,
+            "length": 447.96
+          },
+          {
+            "title": "5. 今回の 25 語総復習 · スペル",
+            "start": 3652.76,
+            "length": 528.84
+          }
+        ],
+        "poster": "media/ep78ja_cover.png",
+        "highlight_words": [
+          {
+            "word": "evaluate",
+            "zh": "評価する；査定する"
+          },
+          {
+            "word": "retire",
+            "zh": "退職する；引退する"
+          },
+          {
+            "word": "ensure",
+            "zh": "確保する；確実にする"
+          },
+          {
+            "word": "collective",
+            "zh": "集団の；共同の"
+          },
+          {
+            "word": "activate",
+            "zh": "有効にする；起動する"
+          }
+        ],
+        "review_words": [],
+        "words_meta": [
+          "stack",
+          "wipe off",
+          "ladder",
+          "cast",
+          "resume",
+          "pull up",
+          "evaluate",
+          "retire",
+          "implement",
+          "anniversary",
+          "ensure",
+          "award",
+          "sculpture",
+          "rehabilitative",
+          "receipt",
+          "amphitheater",
+          "activate",
+          "residential",
+          "affordable",
+          "consultation",
+          "collective",
+          "collaboration",
+          "appreciation",
+          "signature",
+          "circulate"
+        ],
+        "words": [
+          {
+            "word": "stack",
+            "pos": "v./n.",
+            "zh": "積み重ねる；積み重ねたもの",
+            "ex": "Documents are stacked on a desk.",
+            "exzh": "書類が机の上に積み重ねられている。",
+            "ipa": "/stæk/",
+            "audio": "media/words/ep78/stack.mp3",
+            "ex_audio": "media/words/ep78/stack_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "wipe off",
+            "pos": "v.",
+            "zh": "拭き取る；拭いてきれいにする",
+            "ex": "She's wiping off a computer keyboard.",
+            "exzh": "彼女はパソコンのキーボードを拭いている。",
+            "ipa": "/waɪp ɔf/",
+            "audio": "media/words/ep78/wipe-off.mp3",
+            "ex_audio": "media/words/ep78/wipe-off_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "ladder",
+            "pos": "n.",
+            "zh": "はしご",
+            "ex": "A ladder is leaning against the wall.",
+            "exzh": "はしごが壁に立てかけてある。",
+            "ipa": "/ˈlædɚ/",
+            "audio": "media/words/ep78/ladder.mp3",
+            "ex_audio": "media/words/ep78/ladder_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "cast",
+            "pos": "n./v.",
+            "zh": "ギプス；出演者；投げる",
+            "ex": "You've had the cast off your leg for a whole week.",
+            "exzh": "脚のギプスが取れてまる1週間になる。",
+            "ipa": "/kæst/",
+            "audio": "media/words/ep78/cast.mp3",
+            "ex_audio": "media/words/ep78/cast_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "resume",
+            "pos": "v.",
+            "zh": "再開する；取り戻す",
+            "ex": "He hopes to resume normal activities soon.",
+            "exzh": "彼はすぐにふだんの活動を再開したいと思っている。",
+            "ipa": "/rɪˈzum/",
+            "audio": "media/words/ep78/resume.mp3",
+            "ex_audio": "media/words/ep78/resume_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "pull up",
+            "pos": "phr.",
+            "zh": "（画面に）表示する；車を止める",
+            "ex": "Let me pull up your X-rays on this computer.",
+            "exzh": "このパソコンでレントゲン写真を表示しよう。",
+            "ipa": "/pʊl ʌp/",
+            "audio": "media/words/ep78/pull-up.mp3",
+            "ex_audio": "media/words/ep78/pull-up_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "evaluate",
+            "pos": "v.",
+            "zh": "評価する；査定する",
+            "ex": "I'll need to evaluate you first.",
+            "exzh": "まずあなたを評価する必要がある。",
+            "ipa": "/ɪˈvæljuˌeɪt/",
+            "audio": "media/words/ep78/evaluate.mp3",
+            "ex_audio": "media/words/ep78/evaluate_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "retire",
+            "pos": "v.",
+            "zh": "退職する；引退する",
+            "ex": "After nearly 30 years of working here, I'm ready to retire.",
+            "exzh": "ここで30年近く働いて、退職する準備ができた。",
+            "ipa": "/rɪˈtaɪr/",
+            "audio": "media/words/ep78/retire.mp3",
+            "ex_audio": "media/words/ep78/retire_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "implement",
+            "pos": "v.",
+            "zh": "実施する；導入する",
+            "ex": "The safety policies we've implemented have proven to be effective.",
+            "exzh": "私たちが導入した安全方針は効果的だとわかった。",
+            "ipa": "/ˈɪmpləmənt/",
+            "audio": "media/words/ep78/implement.mp3",
+            "ex_audio": "media/words/ep78/implement_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "anniversary",
+            "pos": "n.",
+            "zh": "記念日；…周年",
+            "ex": "The company is holding an anniversary celebration.",
+            "exzh": "その会社は記念祝賀会を開いている。",
+            "ipa": "/ˌænəˈvɝsɚi/",
+            "audio": "media/words/ep78/anniversary.mp3",
+            "ex_audio": "media/words/ep78/anniversary_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "ensure",
+            "pos": "v.",
+            "zh": "確保する；確実にする",
+            "ex": "She helped her company by ensuring safety.",
+            "exzh": "彼女は安全を確保することで会社に貢献した。",
+            "ipa": "/ɛnˈʃʊr/",
+            "audio": "media/words/ep78/ensure.mp3",
+            "ex_audio": "media/words/ep78/ensure_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "award",
+            "pos": "n./v.",
+            "zh": "賞；授与する",
+            "ex": "The company won an industry award.",
+            "exzh": "その会社は業界の賞を受賞した。",
+            "ipa": "/əˈwɔrd/",
+            "audio": "media/words/ep78/award.mp3",
+            "ex_audio": "media/words/ep78/award_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "sculpture",
+            "pos": "n.",
+            "zh": "彫刻；彫刻作品",
+            "ex": "Her outdoor sculptures are in many parks.",
+            "exzh": "彼女の屋外彫刻は多くの公園にある。",
+            "ipa": "/ˈskʌlptʃɚ/",
+            "audio": "media/words/ep78/sculpture.mp3",
+            "ex_audio": "media/words/ep78/sculpture_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "rehabilitative",
+            "pos": "adj.",
+            "zh": "リハビリの；回復のための",
+            "ex": "He works in rehabilitative medicine.",
+            "exzh": "彼はリハビリテーション医学の分野で働いている。",
+            "ipa": "/ˌrihəˈbɪləˌteɪtɪv/",
+            "audio": "media/words/ep78/rehabilitative.mp3",
+            "ex_audio": "media/words/ep78/rehabilitative_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "receipt",
+            "pos": "n.",
+            "zh": "レシート；領収書；受領",
+            "ex": "Keep your receipt in case you want to return the item.",
+            "exzh": "返品する場合に備えてレシートを保管してください。",
+            "ipa": "/rɪˈsit/",
+            "audio": "media/words/ep78/receipt.mp3",
+            "ex_audio": "media/words/ep78/receipt_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "amphitheater",
+            "pos": "n.",
+            "zh": "野外劇場；円形劇場",
+            "ex": "The amphitheater hosts outdoor concerts.",
+            "exzh": "その野外劇場では屋外コンサートが開かれる。",
+            "ipa": "/ˈæmfəθiˈeɪtɚ/",
+            "audio": "media/words/ep78/amphitheater.mp3",
+            "ex_audio": "media/words/ep78/amphitheater_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "activate",
+            "pos": "v.",
+            "zh": "有効にする；起動する",
+            "ex": "You need to activate your account first.",
+            "exzh": "まずアカウントを有効にする必要がある。",
+            "ipa": "/ˈæktəˌveɪt/",
+            "audio": "media/words/ep78/activate.mp3",
+            "ex_audio": "media/words/ep78/activate_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "residential",
+            "pos": "adj.",
+            "zh": "住宅の；居住の",
+            "ex": "We offer residential storage at low rates.",
+            "exzh": "家庭用の保管サービスを低料金で提供します。",
+            "ipa": "/ˌrɛzɪˈdɛnʃəl/",
+            "audio": "media/words/ep78/residential.mp3",
+            "ex_audio": "media/words/ep78/residential_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "affordable",
+            "pos": "adj.",
+            "zh": "手頃な；無理なく払える",
+            "ex": "They rent units at affordable rates.",
+            "exzh": "手頃な料金で保管スペースを貸している。",
+            "ipa": "/əˈfɔrdəbəl/",
+            "audio": "media/words/ep78/affordable.mp3",
+            "ex_audio": "media/words/ep78/affordable_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "consultation",
+            "pos": "n.",
+            "zh": "コンサルティング；相談",
+            "ex": "The firm offers consultation to factories.",
+            "exzh": "その会社は工場にコンサルティングを提供する。",
+            "ipa": "/ˌkɑnsəlˈteɪʃən/",
+            "audio": "media/words/ep78/consultation.mp3",
+            "ex_audio": "media/words/ep78/consultation_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "collective",
+            "pos": "adj.",
+            "zh": "集団の；共同の",
+            "ex": "The team made a collective decision.",
+            "exzh": "チームは全員で決定した。",
+            "ipa": "/kəˈlɛktɪv/",
+            "audio": "media/words/ep78/collective.mp3",
+            "ex_audio": "media/words/ep78/collective_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "collaboration",
+            "pos": "n.",
+            "zh": "協力；共同作業",
+            "ex": "The lunch is in honour of our continued business collaboration.",
+            "exzh": "その昼食は両社の継続的な取引を記念したものだ。",
+            "ipa": "/kəˌlæbɚˈeɪʃən/",
+            "audio": "media/words/ep78/collaboration.mp3",
+            "ex_audio": "media/words/ep78/collaboration_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "appreciation",
+            "pos": "n.",
+            "zh": "感謝；評価",
+            "ex": "This benefit shows our appreciation for veteran employees.",
+            "exzh": "この制度はベテラン社員への感謝を示すものだ。",
+            "ipa": "/əˌpriʃiˈeɪʃən/",
+            "audio": "media/words/ep78/appreciation.mp3",
+            "ex_audio": "media/words/ep78/appreciation_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "signature",
+            "pos": "n.",
+            "zh": "署名；サイン",
+            "ex": "Please add your signature to the card by 1 June.",
+            "exzh": "6月1日までにカードに署名してください。",
+            "ipa": "/ˈsɪɡnətʃɚ/",
+            "audio": "media/words/ep78/signature.mp3",
+            "ex_audio": "media/words/ep78/signature_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "circulate",
+            "pos": "v.",
+            "zh": "回覧する；流通する；循環する",
+            "ex": "We will be circulating a thank-you card.",
+            "exzh": "お礼のカードを回覧します。",
+            "ipa": "/ˈsɝkjəˌleɪt/",
+            "audio": "media/words/ep78/circulate.mp3",
+            "ex_audio": "media/words/ep78/circulate_ex.mp3",
+            "highlight": false,
+            "review": true
+          }
+        ],
+        "has_words": true
+      }
+    },
+    "poster": "media/ep78_cover.png",
+    "theme_ja": "苦手分野特集⑨：Part 1 写真 · Part 3/4 の2セット · Part 5 の11問 · Part 7 のやり直し（Test 1）",
+    "words": [
+      {
+        "word": "stack",
+        "pos": "v./n.",
+        "zh": "堆叠；一摞",
+        "ex": "Documents are stacked on a desk.",
+        "exzh": "文件堆放在桌子上。",
+        "ipa": "/stæk/",
+        "audio": "media/words/ep78/stack.mp3",
+        "ex_audio": "media/words/ep78/stack_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "wipe off",
+        "pos": "v.",
+        "zh": "擦掉；擦干净",
+        "ex": "She's wiping off a computer keyboard.",
+        "exzh": "她在擦电脑键盘。",
+        "ipa": "/waɪp ɔf/",
+        "audio": "media/words/ep78/wipe-off.mp3",
+        "ex_audio": "media/words/ep78/wipe-off_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "ladder",
+        "pos": "n.",
+        "zh": "梯子",
+        "ex": "A ladder is leaning against the wall.",
+        "exzh": "一把梯子靠在墙上。",
+        "ipa": "/ˈlædɚ/",
+        "audio": "media/words/ep78/ladder.mp3",
+        "ex_audio": "media/words/ep78/ladder_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "cast",
+        "pos": "n./v.",
+        "zh": "石膏；演员阵容；投、扔",
+        "ex": "You've had the cast off your leg for a whole week.",
+        "exzh": "你腿上的石膏已经拆了整整一周了。",
+        "ipa": "/kæst/",
+        "audio": "media/words/ep78/cast.mp3",
+        "ex_audio": "media/words/ep78/cast_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "resume",
+        "pos": "v.",
+        "zh": "恢复；重新开始",
+        "ex": "He hopes to resume normal activities soon.",
+        "exzh": "他希望很快恢复正常活动。",
+        "ipa": "/rɪˈzum/",
+        "audio": "media/words/ep78/resume.mp3",
+        "ex_audio": "media/words/ep78/resume_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "pull up",
+        "pos": "phr.",
+        "zh": "调出（资料）；把车停下",
+        "ex": "Let me pull up your X-rays on this computer.",
+        "exzh": "我在这台电脑上把你的 X 光片调出来。",
+        "ipa": "/pʊl ʌp/",
+        "audio": "media/words/ep78/pull-up.mp3",
+        "ex_audio": "media/words/ep78/pull-up_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "evaluate",
+        "pos": "v.",
+        "zh": "评估；评价",
+        "ex": "I'll need to evaluate you first.",
+        "exzh": "我需要先给你做个评估。",
+        "ipa": "/ɪˈvæljuˌeɪt/",
+        "audio": "media/words/ep78/evaluate.mp3",
+        "ex_audio": "media/words/ep78/evaluate_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "retire",
+        "pos": "v.",
+        "zh": "退休；引退",
+        "ex": "After nearly 30 years of working here, I'm ready to retire.",
+        "exzh": "在这里工作了将近 30 年，我准备退休了。",
+        "ipa": "/rɪˈtaɪr/",
+        "audio": "media/words/ep78/retire.mp3",
+        "ex_audio": "media/words/ep78/retire_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "implement",
+        "pos": "v.",
+        "zh": "实施；执行",
+        "ex": "The safety policies we've implemented have proven to be effective.",
+        "exzh": "我们实施的安全政策已经证明是有效的。",
+        "ipa": "/ˈɪmpləmənt/",
+        "audio": "media/words/ep78/implement.mp3",
+        "ex_audio": "media/words/ep78/implement_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "anniversary",
+        "pos": "n.",
+        "zh": "周年纪念",
+        "ex": "The company is holding an anniversary celebration.",
+        "exzh": "公司正在举办周年庆祝会。",
+        "ipa": "/ˌænəˈvɝsɚi/",
+        "audio": "media/words/ep78/anniversary.mp3",
+        "ex_audio": "media/words/ep78/anniversary_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "ensure",
+        "pos": "v.",
+        "zh": "确保",
+        "ex": "She helped her company by ensuring safety.",
+        "exzh": "她通过确保安全帮助了公司。",
+        "ipa": "/ɛnˈʃʊr/",
+        "audio": "media/words/ep78/ensure.mp3",
+        "ex_audio": "media/words/ep78/ensure_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "award",
+        "pos": "n./v.",
+        "zh": "奖；奖项；授予",
+        "ex": "The company won an industry award.",
+        "exzh": "公司获得了一个行业奖项。",
+        "ipa": "/əˈwɔrd/",
+        "audio": "media/words/ep78/award.mp3",
+        "ex_audio": "media/words/ep78/award_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "sculpture",
+        "pos": "n.",
+        "zh": "雕塑；雕刻作品",
+        "ex": "Her outdoor sculptures are in many parks.",
+        "exzh": "她的户外雕塑在很多公园里都有。",
+        "ipa": "/ˈskʌlptʃɚ/",
+        "audio": "media/words/ep78/sculpture.mp3",
+        "ex_audio": "media/words/ep78/sculpture_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "rehabilitative",
+        "pos": "adj.",
+        "zh": "康复的；复健的",
+        "ex": "He works in rehabilitative medicine.",
+        "exzh": "他从事康复医学工作。",
+        "ipa": "/ˌrihəˈbɪləˌteɪtɪv/",
+        "audio": "media/words/ep78/rehabilitative.mp3",
+        "ex_audio": "media/words/ep78/rehabilitative_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "receipt",
+        "pos": "n.",
+        "zh": "收据；收到",
+        "ex": "Keep your receipt in case you want to return the item.",
+        "exzh": "请保留收据，以便退货。",
+        "ipa": "/rɪˈsit/",
+        "audio": "media/words/ep78/receipt.mp3",
+        "ex_audio": "media/words/ep78/receipt_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "amphitheater",
+        "pos": "n.",
+        "zh": "露天剧场；圆形剧场",
+        "ex": "The amphitheater hosts outdoor concerts.",
+        "exzh": "这座露天剧场举办户外音乐会。",
+        "ipa": "/ˈæmfəθiˈeɪtɚ/",
+        "audio": "media/words/ep78/amphitheater.mp3",
+        "ex_audio": "media/words/ep78/amphitheater_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "activate",
+        "pos": "v.",
+        "zh": "开通；激活；启动",
+        "ex": "You need to activate your account first.",
+        "exzh": "你需要先开通账户。",
+        "ipa": "/ˈæktəˌveɪt/",
+        "audio": "media/words/ep78/activate.mp3",
+        "ex_audio": "media/words/ep78/activate_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "residential",
+        "pos": "adj.",
+        "zh": "住宅的；居住的",
+        "ex": "We offer residential storage at low rates.",
+        "exzh": "我们以低价提供居家储物服务。",
+        "ipa": "/ˌrɛzɪˈdɛnʃəl/",
+        "audio": "media/words/ep78/residential.mp3",
+        "ex_audio": "media/words/ep78/residential_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "affordable",
+        "pos": "adj.",
+        "zh": "负担得起的；价格实惠的",
+        "ex": "They rent units at affordable rates.",
+        "exzh": "他们以实惠的价格出租储物间。",
+        "ipa": "/əˈfɔrdəbəl/",
+        "audio": "media/words/ep78/affordable.mp3",
+        "ex_audio": "media/words/ep78/affordable_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "consultation",
+        "pos": "n.",
+        "zh": "咨询；顾问服务；磋商",
+        "ex": "The firm offers consultation to factories.",
+        "exzh": "这家公司为工厂提供咨询。",
+        "ipa": "/ˌkɑnsəlˈteɪʃən/",
+        "audio": "media/words/ep78/consultation.mp3",
+        "ex_audio": "media/words/ep78/consultation_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "collective",
+        "pos": "adj.",
+        "zh": "集体的；共同的",
+        "ex": "The team made a collective decision.",
+        "exzh": "团队做了一个集体决定。",
+        "ipa": "/kəˈlɛktɪv/",
+        "audio": "media/words/ep78/collective.mp3",
+        "ex_audio": "media/words/ep78/collective_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "collaboration",
+        "pos": "n.",
+        "zh": "合作；协作",
+        "ex": "The lunch is in honour of our continued business collaboration.",
+        "exzh": "这次午餐是为了纪念我们持续的业务合作。",
+        "ipa": "/kəˌlæbɚˈeɪʃən/",
+        "audio": "media/words/ep78/collaboration.mp3",
+        "ex_audio": "media/words/ep78/collaboration_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "appreciation",
+        "pos": "n.",
+        "zh": "感谢；欣赏",
+        "ex": "This benefit shows our appreciation for veteran employees.",
+        "exzh": "这项福利表达了我们对资深员工的感谢。",
+        "ipa": "/əˌpriʃiˈeɪʃən/",
+        "audio": "media/words/ep78/appreciation.mp3",
+        "ex_audio": "media/words/ep78/appreciation_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "signature",
+        "pos": "n.",
+        "zh": "签名",
+        "ex": "Please add your signature to the card by 1 June.",
+        "exzh": "请在 6 月 1 日前在卡片上签名。",
+        "ipa": "/ˈsɪɡnətʃɚ/",
+        "audio": "media/words/ep78/signature.mp3",
+        "ex_audio": "media/words/ep78/signature_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "circulate",
+        "pos": "v.",
+        "zh": "传阅；流通；循环",
+        "ex": "We will be circulating a thank-you card.",
+        "exzh": "我们会传阅一张感谢卡。",
+        "ipa": "/ˈsɝkjəˌleɪt/",
+        "audio": "media/words/ep78/circulate.mp3",
+        "ex_audio": "media/words/ep78/circulate_ex.mp3",
+        "highlight": false,
+        "review": true
+      }
+    ]
+  },
+  {
     "number": 77,
     "theme": "错题薄弱项专题⑧：Part 2 第二单元开头空白题 + Part 7 广告 · 邮件 · 短信（Test 1）",
     "date": "2026-11-28",
