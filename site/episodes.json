@@ -1,5 +1,982 @@
 [
   {
+    "number": 79,
+    "theme": "错题薄弱项专题⑩：Part 3 三组 · Part 4 一组 逐句精听 · Part 7 邮件重做（Test 1）",
+    "date": "2026-11-30",
+    "duration_sec": 2901.3,
+    "segments": [
+      {
+        "title": "1. Part 3/4 错题精讲（Test 1 Q32–34 · Q35–37 · Q38–40 · Q71–73 · 逐句精听）",
+        "start": 0.0,
+        "length": 1846.33
+      },
+      {
+        "title": "2. Part 7 重做（Test 1 Q161–163 邮件）",
+        "start": 1846.33,
+        "length": 471.22
+      },
+      {
+        "title": "3. 本期 29 词总复习 · 拼读",
+        "start": 2317.55,
+        "length": 583.77
+      }
+    ],
+    "highlight_words": [
+      {
+        "word": "socialize",
+        "zh": "交际；和人来往"
+      },
+      {
+        "word": "group discount",
+        "zh": "团体折扣"
+      },
+      {
+        "word": "anticipate",
+        "zh": "预计；预期"
+      },
+      {
+        "word": "alternatively",
+        "zh": "或者；另一种办法是"
+      },
+      {
+        "word": "trade fair",
+        "zh": "贸易展；商品交易会"
+      }
+    ],
+    "review_words": [
+      {
+        "word": "compile",
+        "zh": "汇编；整理；资料"
+      },
+      {
+        "word": "slide deck",
+        "zh": "一套幻灯片"
+      },
+      {
+        "word": "retreat",
+        "zh": "；公司；集体外出活动；静修；撤退"
+      },
+      {
+        "word": "trade fair",
+        "zh": "贸易展；商品交易会"
+      },
+      {
+        "word": "socialize",
+        "zh": "交际；和人来往"
+      },
+      {
+        "word": "drop off",
+        "zh": "送到；放下；归还"
+      },
+      {
+        "word": "be aware that",
+        "zh": "注意到；要知道"
+      },
+      {
+        "word": "late fee",
+        "zh": "滞纳金；逾期费"
+      },
+      {
+        "word": "business hours",
+        "zh": "营业时间"
+      },
+      {
+        "word": "renovation",
+        "zh": "翻修；改造"
+      },
+      {
+        "word": "entertain",
+        "zh": "使快乐；招待；娱乐"
+      },
+      {
+        "word": "shuttle",
+        "zh": "接驳车；往返班车；往返运送"
+      },
+      {
+        "word": "group discount",
+        "zh": "团体折扣"
+      },
+      {
+        "word": "indoor",
+        "zh": "室内的"
+      },
+      {
+        "word": "look into",
+        "zh": "调查；了解"
+      },
+      {
+        "word": "product development",
+        "zh": "产品开发"
+      },
+      {
+        "word": "board of directors",
+        "zh": "董事会"
+      },
+      {
+        "word": "be packed with",
+        "zh": "装满；充满"
+      },
+      {
+        "word": "capability",
+        "zh": "能力；性能；功能"
+      },
+      {
+        "word": "anticipate",
+        "zh": "预计；预期"
+      },
+      {
+        "word": "exceed",
+        "zh": "超过；超出"
+      },
+      {
+        "word": "sales associate",
+        "zh": "销售员；店员"
+      },
+      {
+        "word": "shatterproof",
+        "zh": "防碎的；防摔的"
+      },
+      {
+        "word": "demand",
+        "zh": "需求；要求"
+      },
+      {
+        "word": "committee",
+        "zh": "委员会"
+      },
+      {
+        "word": "update",
+        "zh": "最新情况；更新"
+      },
+      {
+        "word": "recipe",
+        "zh": "食谱；菜谱；秘诀"
+      },
+      {
+        "word": "alternatively",
+        "zh": "或者；另一种办法是"
+      },
+      {
+        "word": "fund-raiser",
+        "zh": "募捐活动；筹款活动"
+      }
+    ],
+    "video": "https://zixuniaowu.github.io/toeic800-media5/ep79.mp4",
+    "script_pdf": "media/ep79_script.pdf",
+    "source_video": "ep79.mp4",
+    "languages": {
+      "zh": {
+        "label": "中文版",
+        "page": "ep79.html",
+        "video": "https://zixuniaowu.github.io/toeic800-media5/ep79.mp4",
+        "script_pdf": "media/ep79_script.pdf",
+        "duration_sec": 2901.3,
+        "theme": "错题薄弱项专题⑩：Part 3 三组 · Part 4 一组 逐句精听 · Part 7 邮件重做（Test 1）",
+        "segments": [
+          {
+            "title": "1. Part 3/4 错题精讲（Test 1 Q32–34 · Q35–37 · Q38–40 · Q71–73 · 逐句精听）",
+            "start": 0.0,
+            "length": 1846.33
+          },
+          {
+            "title": "2. Part 7 重做（Test 1 Q161–163 邮件）",
+            "start": 1846.33,
+            "length": 471.22
+          },
+          {
+            "title": "3. 本期 29 词总复习 · 拼读",
+            "start": 2317.55,
+            "length": 583.77
+          }
+        ],
+        "has_words": true
+      },
+      "ja": {
+        "label": "日本語版",
+        "page": "ep79ja.html",
+        "video": "https://zixuniaowu.github.io/toeic800-media5/ep79ja.mp4",
+        "script_pdf": "media/ep79ja_script.pdf",
+        "duration_sec": 3663.2,
+        "theme": "苦手分野特集⑩：Part 3 の3セット · Part 4 の1セットを1文ずつ精聴 · Part 7 メールのやり直し（Test 1）",
+        "segments": [
+          {
+            "title": "1. Part 3/4 間違い直し（Test 1 Q32–34 · Q35–37 · Q38–40 · Q71–73 · 1文ずつ精聴）",
+            "start": 0.0,
+            "length": 2428.54
+          },
+          {
+            "title": "2. Part 7 やり直し（Test 1 Q161–163 メール）",
+            "start": 2428.54,
+            "length": 586.88
+          },
+          {
+            "title": "3. 今回の 29 語総復習 · スペル",
+            "start": 3015.42,
+            "length": 647.75
+          }
+        ],
+        "poster": "media/ep79ja_cover.png",
+        "highlight_words": [
+          {
+            "word": "socialize",
+            "zh": "人と交流する；付き合う"
+          },
+          {
+            "word": "group discount",
+            "zh": "団体割引"
+          },
+          {
+            "word": "anticipate",
+            "zh": "予想する；見込む"
+          },
+          {
+            "word": "alternatively",
+            "zh": "あるいは；代わりに"
+          },
+          {
+            "word": "trade fair",
+            "zh": "見本市；展示会"
+          }
+        ],
+        "review_words": [],
+        "words_meta": [
+          "compile",
+          "slide deck",
+          "retreat",
+          "trade fair",
+          "socialize",
+          "drop off",
+          "be aware that",
+          "late fee",
+          "business hours",
+          "renovation",
+          "entertain",
+          "shuttle",
+          "group discount",
+          "indoor",
+          "look into",
+          "product development",
+          "board of directors",
+          "be packed with",
+          "capability",
+          "anticipate",
+          "exceed",
+          "sales associate",
+          "shatterproof",
+          "demand",
+          "committee",
+          "update",
+          "recipe",
+          "alternatively",
+          "fund-raiser"
+        ],
+        "words": [
+          {
+            "word": "compile",
+            "pos": "v.",
+            "zh": "（資料を）まとめる；編集する",
+            "ex": "I compiled the data on the team's quarterly sales figures.",
+            "exzh": "チームの四半期の売上データをまとめた。",
+            "ipa": "/kəmˈpaɪl/",
+            "audio": "media/words/ep79/compile.mp3",
+            "ex_audio": "media/words/ep79/compile_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "slide deck",
+            "pos": "n.",
+            "zh": "スライド一式",
+            "ex": "I put together the slide deck last night.",
+            "exzh": "昨夜スライドを作っておいた。",
+            "ipa": "/slaɪd dɛk/",
+            "audio": "media/words/ep79/slide-deck.mp3",
+            "ex_audio": "media/words/ep79/slide-deck_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "retreat",
+            "pos": "n./v.",
+            "zh": "（会社の）合宿；研修旅行；退く",
+            "ex": "The company retreat is in the mountains.",
+            "exzh": "会社の合宿は山で行われる。",
+            "ipa": "/riˈtrit/",
+            "audio": "media/words/ep79/retreat.mp3",
+            "ex_audio": "media/words/ep79/retreat_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "trade fair",
+            "pos": "n.",
+            "zh": "見本市；展示会",
+            "ex": "We will have a booth at the trade fair.",
+            "exzh": "見本市にブースを出す予定だ。",
+            "ipa": "/treɪd fɛr/",
+            "audio": "media/words/ep79/trade-fair.mp3",
+            "ex_audio": "media/words/ep79/trade-fair_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "socialize",
+            "pos": "v.",
+            "zh": "人と交流する；付き合う",
+            "ex": "The event is a chance to socialize with colleagues.",
+            "exzh": "そのイベントは同僚と交流する機会だ。",
+            "ipa": "/ˈsoʊʃəˌlaɪz/",
+            "audio": "media/words/ep79/socialize.mp3",
+            "ex_audio": "media/words/ep79/socialize_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "drop off",
+            "pos": "phr.",
+            "zh": "届ける；置いていく；返却する",
+            "ex": "Could I drop the car off in Oakland instead?",
+            "exzh": "代わりに Oakland で車を返却できますか。",
+            "ipa": "/drɑp ɔf/",
+            "audio": "media/words/ep79/drop-off.mp3",
+            "ex_audio": "media/words/ep79/drop-off_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "be aware that",
+            "pos": "phr.",
+            "zh": "…に注意する；…を承知する",
+            "ex": "Please be aware that the office closes early on Sundays.",
+            "exzh": "営業所は日曜日は早く閉まりますのでご注意ください。",
+            "ipa": "/bi əˈwɛr ðæt/",
+            "audio": "media/words/ep79/be-aware-that.mp3",
+            "ex_audio": "media/words/ep79/be-aware-that_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "late fee",
+            "pos": "n.",
+            "zh": "延滞料",
+            "ex": "I don't want to pay any late fees.",
+            "exzh": "延滞料は払いたくない。",
+            "ipa": "/leɪt fi/",
+            "audio": "media/words/ep79/late-fee.mp3",
+            "ex_audio": "media/words/ep79/late-fee_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "business hours",
+            "pos": "n.",
+            "zh": "営業時間",
+            "ex": "Our business hours are nine to five.",
+            "exzh": "当店の営業時間は9時から5時です。",
+            "ipa": "/ˈbɪznəs ˈaʊɚz/",
+            "audio": "media/words/ep79/business-hours.mp3",
+            "ex_audio": "media/words/ep79/business-hours_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "renovation",
+            "pos": "n.",
+            "zh": "改修；改装",
+            "ex": "Renovations will provide hundreds of jobs.",
+            "exzh": "改修で数百人の雇用が生まれる。",
+            "ipa": "/ˌrɛnəˈveɪʃən/",
+            "audio": "media/words/ep79/renovation.mp3",
+            "ex_audio": "media/words/ep79/renovation_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "entertain",
+            "pos": "v.",
+            "zh": "楽しませる；もてなす",
+            "ex": "We need to keep our guests entertained.",
+            "exzh": "お客さんを楽しませ続ける必要がある。",
+            "ipa": "/ˌɛntɚˈteɪn/",
+            "audio": "media/words/ep79/entertain.mp3",
+            "ex_audio": "media/words/ep79/entertain_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "shuttle",
+            "pos": "n./v.",
+            "zh": "シャトル便；往復便；往復で運ぶ",
+            "ex": "A new shuttle station will open at the airport.",
+            "exzh": "空港に新しいシャトル乗り場ができる。",
+            "ipa": "/ˈʃʌtəl/",
+            "audio": "media/words/ep79/shuttle.mp3",
+            "ex_audio": "media/words/ep79/shuttle_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "group discount",
+            "pos": "n.",
+            "zh": "団体割引",
+            "ex": "We might be able to get group discounts.",
+            "exzh": "団体割引を受けられるかもしれない。",
+            "ipa": "/ɡrup dɪˈskaʊnt/",
+            "audio": "media/words/ep79/group-discount.mp3",
+            "ex_audio": "media/words/ep79/group-discount_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "indoor",
+            "pos": "adj.",
+            "zh": "屋内の；室内の",
+            "ex": "The museums offer indoor activities.",
+            "exzh": "美術館は屋内のアクティビティを提供している。",
+            "ipa": "/ˈɪnˌdɔr/",
+            "audio": "media/words/ep79/indoor.mp3",
+            "ex_audio": "media/words/ep79/indoor_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "look into",
+            "pos": "phr.",
+            "zh": "調べる；検討する",
+            "ex": "I'll look into available discounts.",
+            "exzh": "利用できる割引を調べてみる。",
+            "ipa": "/lʊk ˈɪntu/",
+            "audio": "media/words/ep79/look-into.mp3",
+            "ex_audio": "media/words/ep79/look-into_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "product development",
+            "pos": "n.",
+            "zh": "製品開発",
+            "ex": "She is the leader of the product development team.",
+            "exzh": "彼女は製品開発チームのリーダーだ。",
+            "ipa": "/ˈprɑdəkt dɪˈvɛləpmənt/",
+            "audio": "media/words/ep79/product-development.mp3",
+            "ex_audio": "media/words/ep79/product-development_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "board of directors",
+            "pos": "n.",
+            "zh": "取締役会",
+            "ex": "She reported to the board of directors.",
+            "exzh": "彼女は取締役会に報告した。",
+            "ipa": "/bɔrd əv dɚˈɛktɚz/",
+            "audio": "media/words/ep79/board-of-directors.mp3",
+            "ex_audio": "media/words/ep79/board-of-directors_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "be packed with",
+            "pos": "phr.",
+            "zh": "…がぎっしり詰まっている",
+            "ex": "This model is packed with features.",
+            "exzh": "このモデルには機能がぎっしり詰まっている。",
+            "ipa": "/bi pækt wɪð/",
+            "audio": "media/words/ep79/be-packed-with.mp3",
+            "ex_audio": "media/words/ep79/be-packed-with_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "capability",
+            "pos": "n.",
+            "zh": "能力；性能；機能",
+            "ex": "The new model has a powerful messaging capability.",
+            "exzh": "新しいモデルには強力なメッセージ機能がある。",
+            "ipa": "/ˌkeɪpəˈbɪləti/",
+            "audio": "media/words/ep79/capability.mp3",
+            "ex_audio": "media/words/ep79/capability_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "anticipate",
+            "pos": "v.",
+            "zh": "予想する；見込む",
+            "ex": "I anticipate sales will exceed our expectations.",
+            "exzh": "売上は予想を上回ると見込んでいる。",
+            "ipa": "/ænˈtɪsəˌpeɪt/",
+            "audio": "media/words/ep79/anticipate.mp3",
+            "ex_audio": "media/words/ep79/anticipate_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "exceed",
+            "pos": "v.",
+            "zh": "上回る；超える",
+            "ex": "Sales exceeded all our expectations.",
+            "exzh": "売上はあらゆる予想を上回った。",
+            "ipa": "/ɪkˈsid/",
+            "audio": "media/words/ep79/exceed.mp3",
+            "ex_audio": "media/words/ep79/exceed_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "sales associate",
+            "pos": "n.",
+            "zh": "販売員；店員",
+            "ex": "A sales associate helped me find a phone.",
+            "exzh": "販売員が電話を探すのを手伝ってくれた。",
+            "ipa": "/seɪlz əˈsoʊsiət/",
+            "audio": "media/words/ep79/sales-associate.mp3",
+            "ex_audio": "media/words/ep79/sales-associate_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "shatterproof",
+            "pos": "adj.",
+            "zh": "割れない；飛散防止の",
+            "ex": "The phone has a shatterproof screen.",
+            "exzh": "その電話の画面は割れにくい。",
+            "ipa": "/ˈʃætɚˌpruf/",
+            "audio": "media/words/ep79/shatterproof.mp3",
+            "ex_audio": "media/words/ep79/shatterproof_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "demand",
+            "pos": "n./v.",
+            "zh": "需要；要求する",
+            "ex": "Demand for the new phone will be high.",
+            "exzh": "新しい電話の需要は高くなるだろう。",
+            "ipa": "/dɪˈmænd/",
+            "audio": "media/words/ep79/demand.mp3",
+            "ex_audio": "media/words/ep79/demand_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "committee",
+            "pos": "n.",
+            "zh": "委員会",
+            "ex": "She is a member of the Employee Wellness Committee.",
+            "exzh": "彼女は社員健康委員会のメンバーだ。",
+            "ipa": "/kəˈmɪti/",
+            "audio": "media/words/ep79/committee.mp3",
+            "ex_audio": "media/words/ep79/committee_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "update",
+            "pos": "n./v.",
+            "zh": "最新情報；更新する",
+            "ex": "He sent an update on committee activities.",
+            "exzh": "彼は委員会の活動の最新情報を送った。",
+            "ipa": "/əpˈdeɪt/",
+            "audio": "media/words/ep79/update.mp3",
+            "ex_audio": "media/words/ep79/update_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "recipe",
+            "pos": "n.",
+            "zh": "レシピ；調理法；秘訣",
+            "ex": "Employees submitted healthy recipes.",
+            "exzh": "社員が健康的なレシピを提出した。",
+            "ipa": "/ˈrɛsəpi/",
+            "audio": "media/words/ep79/recipe.mp3",
+            "ex_audio": "media/words/ep79/recipe_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "alternatively",
+            "pos": "adv.",
+            "zh": "あるいは；代わりに",
+            "ex": "Alternatively, we could print the recipes as a book.",
+            "exzh": "あるいは、レシピを本として印刷することもできる。",
+            "ipa": "/ɔlˈtɝnətɪvli/",
+            "audio": "media/words/ep79/alternatively.mp3",
+            "ex_audio": "media/words/ep79/alternatively_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "fund-raiser",
+            "pos": "n.",
+            "zh": "募金活動；資金集めのイベント",
+            "ex": "We could sell the book as a fund-raiser.",
+            "exzh": "その本を募金活動として販売することもできる。",
+            "ipa": "/ˈfʌnˌdreɪzɚ/",
+            "audio": "media/words/ep79/fund-raiser.mp3",
+            "ex_audio": "media/words/ep79/fund-raiser_ex.mp3",
+            "highlight": false,
+            "review": true
+          }
+        ],
+        "has_words": true
+      }
+    },
+    "poster": "media/ep79_cover.png",
+    "theme_ja": "苦手分野特集⑩：Part 3 の3セット · Part 4 の1セットを1文ずつ精聴 · Part 7 メールのやり直し（Test 1）",
+    "words": [
+      {
+        "word": "compile",
+        "pos": "v.",
+        "zh": "汇编；整理（资料）",
+        "ex": "I compiled the data on the team's quarterly sales figures.",
+        "exzh": "我整理了团队的季度销售数据。",
+        "ipa": "/kəmˈpaɪl/",
+        "audio": "media/words/ep79/compile.mp3",
+        "ex_audio": "media/words/ep79/compile_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "slide deck",
+        "pos": "n.",
+        "zh": "一套幻灯片",
+        "ex": "I put together the slide deck last night.",
+        "exzh": "我昨晚做好了幻灯片。",
+        "ipa": "/slaɪd dɛk/",
+        "audio": "media/words/ep79/slide-deck.mp3",
+        "ex_audio": "media/words/ep79/slide-deck_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "retreat",
+        "pos": "n./v.",
+        "zh": "（公司）集体外出活动；静修；撤退",
+        "ex": "The company retreat is in the mountains.",
+        "exzh": "公司的集体外出活动在山里举行。",
+        "ipa": "/riˈtrit/",
+        "audio": "media/words/ep79/retreat.mp3",
+        "ex_audio": "media/words/ep79/retreat_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "trade fair",
+        "pos": "n.",
+        "zh": "贸易展；商品交易会",
+        "ex": "We will have a booth at the trade fair.",
+        "exzh": "我们会在贸易展上设一个展位。",
+        "ipa": "/treɪd fɛr/",
+        "audio": "media/words/ep79/trade-fair.mp3",
+        "ex_audio": "media/words/ep79/trade-fair_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "socialize",
+        "pos": "v.",
+        "zh": "交际；和人来往",
+        "ex": "The event is a chance to socialize with colleagues.",
+        "exzh": "这个活动是和同事交际的机会。",
+        "ipa": "/ˈsoʊʃəˌlaɪz/",
+        "audio": "media/words/ep79/socialize.mp3",
+        "ex_audio": "media/words/ep79/socialize_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "drop off",
+        "pos": "phr.",
+        "zh": "送到；放下；归还",
+        "ex": "Could I drop the car off in Oakland instead?",
+        "exzh": "我能改在奥克兰还车吗？",
+        "ipa": "/drɑp ɔf/",
+        "audio": "media/words/ep79/drop-off.mp3",
+        "ex_audio": "media/words/ep79/drop-off_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "be aware that",
+        "pos": "phr.",
+        "zh": "注意到；要知道",
+        "ex": "Please be aware that the office closes early on Sundays.",
+        "exzh": "请注意，营业所周日提早关门。",
+        "ipa": "/bi əˈwɛr ðæt/",
+        "audio": "media/words/ep79/be-aware-that.mp3",
+        "ex_audio": "media/words/ep79/be-aware-that_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "late fee",
+        "pos": "n.",
+        "zh": "滞纳金；逾期费",
+        "ex": "I don't want to pay any late fees.",
+        "exzh": "我不想付滞纳金。",
+        "ipa": "/leɪt fi/",
+        "audio": "media/words/ep79/late-fee.mp3",
+        "ex_audio": "media/words/ep79/late-fee_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "business hours",
+        "pos": "n.",
+        "zh": "营业时间",
+        "ex": "Our business hours are nine to five.",
+        "exzh": "我们的营业时间是九点到五点。",
+        "ipa": "/ˈbɪznəs ˈaʊɚz/",
+        "audio": "media/words/ep79/business-hours.mp3",
+        "ex_audio": "media/words/ep79/business-hours_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "renovation",
+        "pos": "n.",
+        "zh": "翻修；改造",
+        "ex": "Renovations will provide hundreds of jobs.",
+        "exzh": "翻修会提供几百个工作岗位。",
+        "ipa": "/ˌrɛnəˈveɪʃən/",
+        "audio": "media/words/ep79/renovation.mp3",
+        "ex_audio": "media/words/ep79/renovation_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "entertain",
+        "pos": "v.",
+        "zh": "使快乐；招待；娱乐",
+        "ex": "We need to keep our guests entertained.",
+        "exzh": "我们要让客人一直玩得开心。",
+        "ipa": "/ˌɛntɚˈteɪn/",
+        "audio": "media/words/ep79/entertain.mp3",
+        "ex_audio": "media/words/ep79/entertain_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "shuttle",
+        "pos": "n./v.",
+        "zh": "接驳车；往返班车；往返运送",
+        "ex": "A new shuttle station will open at the airport.",
+        "exzh": "机场将开设一个新的接驳车站。",
+        "ipa": "/ˈʃʌtəl/",
+        "audio": "media/words/ep79/shuttle.mp3",
+        "ex_audio": "media/words/ep79/shuttle_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "group discount",
+        "pos": "n.",
+        "zh": "团体折扣",
+        "ex": "We might be able to get group discounts.",
+        "exzh": "我们说不定能拿到团体折扣。",
+        "ipa": "/ɡrup dɪˈskaʊnt/",
+        "audio": "media/words/ep79/group-discount.mp3",
+        "ex_audio": "media/words/ep79/group-discount_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "indoor",
+        "pos": "adj.",
+        "zh": "室内的",
+        "ex": "The museums offer indoor activities.",
+        "exzh": "美术馆提供室内活动。",
+        "ipa": "/ˈɪnˌdɔr/",
+        "audio": "media/words/ep79/indoor.mp3",
+        "ex_audio": "media/words/ep79/indoor_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "look into",
+        "pos": "phr.",
+        "zh": "调查；了解",
+        "ex": "I'll look into available discounts.",
+        "exzh": "我会了解一下有什么折扣。",
+        "ipa": "/lʊk ˈɪntu/",
+        "audio": "media/words/ep79/look-into.mp3",
+        "ex_audio": "media/words/ep79/look-into_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "product development",
+        "pos": "n.",
+        "zh": "产品开发",
+        "ex": "She is the leader of the product development team.",
+        "exzh": "她是产品开发团队的负责人。",
+        "ipa": "/ˈprɑdəkt dɪˈvɛləpmənt/",
+        "audio": "media/words/ep79/product-development.mp3",
+        "ex_audio": "media/words/ep79/product-development_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "board of directors",
+        "pos": "n.",
+        "zh": "董事会",
+        "ex": "She reported to the board of directors.",
+        "exzh": "她向董事会做了汇报。",
+        "ipa": "/bɔrd əv dɚˈɛktɚz/",
+        "audio": "media/words/ep79/board-of-directors.mp3",
+        "ex_audio": "media/words/ep79/board-of-directors_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "be packed with",
+        "pos": "phr.",
+        "zh": "装满；充满",
+        "ex": "This model is packed with features.",
+        "exzh": "这款手机功能非常多。",
+        "ipa": "/bi pækt wɪð/",
+        "audio": "media/words/ep79/be-packed-with.mp3",
+        "ex_audio": "media/words/ep79/be-packed-with_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "capability",
+        "pos": "n.",
+        "zh": "能力；性能；功能",
+        "ex": "The new model has a powerful messaging capability.",
+        "exzh": "新款有强大的短信功能。",
+        "ipa": "/ˌkeɪpəˈbɪləti/",
+        "audio": "media/words/ep79/capability.mp3",
+        "ex_audio": "media/words/ep79/capability_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "anticipate",
+        "pos": "v.",
+        "zh": "预计；预期",
+        "ex": "I anticipate sales will exceed our expectations.",
+        "exzh": "我预计销量会超过我们的预期。",
+        "ipa": "/ænˈtɪsəˌpeɪt/",
+        "audio": "media/words/ep79/anticipate.mp3",
+        "ex_audio": "media/words/ep79/anticipate_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "exceed",
+        "pos": "v.",
+        "zh": "超过；超出",
+        "ex": "Sales exceeded all our expectations.",
+        "exzh": "销量超过了我们所有的预期。",
+        "ipa": "/ɪkˈsid/",
+        "audio": "media/words/ep79/exceed.mp3",
+        "ex_audio": "media/words/ep79/exceed_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "sales associate",
+        "pos": "n.",
+        "zh": "销售员；店员",
+        "ex": "A sales associate helped me find a phone.",
+        "exzh": "一位销售员帮我找到了一部手机。",
+        "ipa": "/seɪlz əˈsoʊsiət/",
+        "audio": "media/words/ep79/sales-associate.mp3",
+        "ex_audio": "media/words/ep79/sales-associate_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "shatterproof",
+        "pos": "adj.",
+        "zh": "防碎的；防摔的",
+        "ex": "The phone has a shatterproof screen.",
+        "exzh": "这部手机的屏幕是防碎的。",
+        "ipa": "/ˈʃætɚˌpruf/",
+        "audio": "media/words/ep79/shatterproof.mp3",
+        "ex_audio": "media/words/ep79/shatterproof_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "demand",
+        "pos": "n./v.",
+        "zh": "需求；要求",
+        "ex": "Demand for the new phone will be high.",
+        "exzh": "新款手机的需求会很大。",
+        "ipa": "/dɪˈmænd/",
+        "audio": "media/words/ep79/demand.mp3",
+        "ex_audio": "media/words/ep79/demand_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "committee",
+        "pos": "n.",
+        "zh": "委员会",
+        "ex": "She is a member of the Employee Wellness Committee.",
+        "exzh": "她是员工健康委员会的成员。",
+        "ipa": "/kəˈmɪti/",
+        "audio": "media/words/ep79/committee.mp3",
+        "ex_audio": "media/words/ep79/committee_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "update",
+        "pos": "n./v.",
+        "zh": "最新情况；更新",
+        "ex": "He sent an update on committee activities.",
+        "exzh": "他发来了委员会活动的最新情况。",
+        "ipa": "/əpˈdeɪt/",
+        "audio": "media/words/ep79/update.mp3",
+        "ex_audio": "media/words/ep79/update_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "recipe",
+        "pos": "n.",
+        "zh": "食谱；菜谱；秘诀",
+        "ex": "Employees submitted healthy recipes.",
+        "exzh": "员工们提交了健康食谱。",
+        "ipa": "/ˈrɛsəpi/",
+        "audio": "media/words/ep79/recipe.mp3",
+        "ex_audio": "media/words/ep79/recipe_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "alternatively",
+        "pos": "adv.",
+        "zh": "或者；另一种办法是",
+        "ex": "Alternatively, we could print the recipes as a book.",
+        "exzh": "或者，我们也可以把食谱印成一本书。",
+        "ipa": "/ɔlˈtɝnətɪvli/",
+        "audio": "media/words/ep79/alternatively.mp3",
+        "ex_audio": "media/words/ep79/alternatively_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "fund-raiser",
+        "pos": "n.",
+        "zh": "募捐活动；筹款活动",
+        "ex": "We could sell the book as a fund-raiser.",
+        "exzh": "我们可以把这本书作为募捐活动来卖。",
+        "ipa": "/ˈfʌnˌdreɪzɚ/",
+        "audio": "media/words/ep79/fund-raiser.mp3",
+        "ex_audio": "media/words/ep79/fund-raiser_ex.mp3",
+        "highlight": false,
+        "review": true
+      }
+    ]
+  },
+  {
     "number": 78,
     "theme": "错题薄弱项专题⑨：Part 1 照片 · Part 3/4 两组 · Part 5 十一题 · Part 7 重做（Test 1）",
     "date": "2026-11-29",
