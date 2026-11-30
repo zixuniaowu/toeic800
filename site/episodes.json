@@ -1,5 +1,1011 @@
 [
   {
+    "number": 80,
+    "theme": "错题薄弱项专题⑪：Part 4 两组逐句精听 · Test 3 Part 4 加练 · Part 7 点评重做",
+    "date": "2026-12-01",
+    "duration_sec": 2358.5,
+    "segments": [
+      {
+        "title": "1. Part 4 错题精讲（Test 1 Q74–76 · Q89–91 · Test 3 Q74–76 · 逐句精听）",
+        "start": 0.0,
+        "length": 1486.78
+      },
+      {
+        "title": "2. Part 7 重做（Test 3 Q154–155 网上点评）",
+        "start": 1486.78,
+        "length": 308.75
+      },
+      {
+        "title": "3. 本期 30 词总复习 · 拼读",
+        "start": 1795.53,
+        "length": 563.0
+      }
+    ],
+    "highlight_words": [
+      {
+        "word": "ripple",
+        "zh": "像涟漪一样扩散；涟漪"
+      },
+      {
+        "word": "overbooking",
+        "zh": "超额预订"
+      },
+      {
+        "word": "without success",
+        "zh": "没有成功；徒劳"
+      },
+      {
+        "word": "food court",
+        "zh": "美食广场"
+      },
+      {
+        "word": "certificate",
+        "zh": "证书"
+      }
+    ],
+    "review_words": [
+      {
+        "word": "report live",
+        "zh": "现场直播报道"
+      },
+      {
+        "word": "mount",
+        "zh": "增加；累积；登上"
+      },
+      {
+        "word": "glitch",
+        "zh": "小故障；小毛病"
+      },
+      {
+        "word": "cancellation",
+        "zh": "取消"
+      },
+      {
+        "word": "affect",
+        "zh": "影响"
+      },
+      {
+        "word": "ripple",
+        "zh": "像涟漪一样扩散；涟漪"
+      },
+      {
+        "word": "throughout",
+        "zh": "遍及；在整个期间"
+      },
+      {
+        "word": "authorities",
+        "zh": "当局；主管部门"
+      },
+      {
+        "word": "without success",
+        "zh": "没有成功；徒劳"
+      },
+      {
+        "word": "convention center",
+        "zh": "会展中心；会议中心"
+      },
+      {
+        "word": "malfunction",
+        "zh": "故障；出故障"
+      },
+      {
+        "word": "overbooking",
+        "zh": "超额预订"
+      },
+      {
+        "word": "city council",
+        "zh": "市议会"
+      },
+      {
+        "word": "renovation",
+        "zh": "翻修；装修；整修"
+      },
+      {
+        "word": "spokesperson",
+        "zh": "发言人"
+      },
+      {
+        "word": "complete",
+        "zh": "完成；完整的"
+      },
+      {
+        "word": "food court",
+        "zh": "美食广场"
+      },
+      {
+        "word": "stock market",
+        "zh": "股票市场"
+      },
+      {
+        "word": "analysis",
+        "zh": "分析"
+      },
+      {
+        "word": "reminder",
+        "zh": "提醒；提示"
+      },
+      {
+        "word": "webinar",
+        "zh": "网络研讨会；在线讲座"
+      },
+      {
+        "word": "gift card",
+        "zh": "礼品卡"
+      },
+      {
+        "word": "adjust",
+        "zh": "调整；适应"
+      },
+      {
+        "word": "inventory",
+        "zh": "库存；存货清单"
+      },
+      {
+        "word": "certificate",
+        "zh": "证书"
+      },
+      {
+        "word": "experienced",
+        "zh": "有经验的"
+      },
+      {
+        "word": "knowledgeable",
+        "zh": "知识丰富的；很懂行的"
+      },
+      {
+        "word": "landmark",
+        "zh": "地标；名胜"
+      },
+      {
+        "word": "reasonable",
+        "zh": "合理的；价格公道的"
+      },
+      {
+        "word": "definitely",
+        "zh": "一定；肯定；确实"
+      }
+    ],
+    "video": "https://zixuniaowu.github.io/toeic800-media6/ep80.mp4",
+    "script_pdf": "media/ep80_script.pdf",
+    "source_video": "ep80.mp4",
+    "languages": {
+      "zh": {
+        "label": "中文版",
+        "page": "ep80.html",
+        "video": "https://zixuniaowu.github.io/toeic800-media6/ep80.mp4",
+        "script_pdf": "media/ep80_script.pdf",
+        "duration_sec": 2358.5,
+        "theme": "错题薄弱项专题⑪：Part 4 两组逐句精听 · Test 3 Part 4 加练 · Part 7 点评重做",
+        "segments": [
+          {
+            "title": "1. Part 4 错题精讲（Test 1 Q74–76 · Q89–91 · Test 3 Q74–76 · 逐句精听）",
+            "start": 0.0,
+            "length": 1486.78
+          },
+          {
+            "title": "2. Part 7 重做（Test 3 Q154–155 网上点评）",
+            "start": 1486.78,
+            "length": 308.75
+          },
+          {
+            "title": "3. 本期 30 词总复习 · 拼读",
+            "start": 1795.53,
+            "length": 563.0
+          }
+        ],
+        "has_words": true
+      },
+      "ja": {
+        "label": "日本語版",
+        "page": "ep80ja.html",
+        "video": "https://zixuniaowu.github.io/toeic800-media6/ep80ja.mp4",
+        "script_pdf": "media/ep80ja_script.pdf",
+        "duration_sec": 2962.5,
+        "theme": "苦手分野特集⑪：Part 4 の2セットを1文ずつ精聴 · Test 3 Part 4 の追加練習 · Part 7 レビューのやり直し",
+        "segments": [
+          {
+            "title": "1. Part 4 間違い直し（Test 1 Q74–76 · Q89–91 · Test 3 Q74–76 · 1文ずつ精聴）",
+            "start": 0.0,
+            "length": 1945.23
+          },
+          {
+            "title": "2. Part 7 やり直し（Test 3 Q154–155 オンラインレビュー）",
+            "start": 1945.23,
+            "length": 388.16
+          },
+          {
+            "title": "3. 今回の 30 語総復習 · スペル",
+            "start": 2333.39,
+            "length": 629.14
+          }
+        ],
+        "poster": "media/ep80ja_cover.png",
+        "highlight_words": [
+          {
+            "word": "ripple",
+            "zh": "波紋のように広がる；さざ波"
+          },
+          {
+            "word": "overbooking",
+            "zh": "オーバーブッキング；定員以上の予約"
+          },
+          {
+            "word": "without success",
+            "zh": "うまくいかずに；成果なく"
+          },
+          {
+            "word": "food court",
+            "zh": "フードコート"
+          },
+          {
+            "word": "certificate",
+            "zh": "証明書；修了証"
+          }
+        ],
+        "review_words": [],
+        "words_meta": [
+          "report live",
+          "mount",
+          "glitch",
+          "cancellation",
+          "affect",
+          "ripple",
+          "throughout",
+          "authorities",
+          "without success",
+          "convention center",
+          "malfunction",
+          "overbooking",
+          "city council",
+          "renovation",
+          "spokesperson",
+          "complete",
+          "food court",
+          "stock market",
+          "analysis",
+          "reminder",
+          "webinar",
+          "gift card",
+          "adjust",
+          "inventory",
+          "certificate",
+          "experienced",
+          "knowledgeable",
+          "landmark",
+          "reasonable",
+          "definitely"
+        ],
+        "words": [
+          {
+            "word": "report live",
+            "pos": "phr.",
+            "zh": "生中継で伝える",
+            "ex": "I'm reporting live from the airport.",
+            "exzh": "空港から生中継でお伝えしています。",
+            "ipa": "/riˈpɔrt laɪv/",
+            "audio": "media/words/ep80/report-live.mp3",
+            "ex_audio": "media/words/ep80/report-live_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "mount",
+            "pos": "v.",
+            "zh": "増える；積み重なる；登る",
+            "ex": "Travel delays are mounting this evening.",
+            "exzh": "今夜は遅れが増え続けている。",
+            "ipa": "/maʊnt/",
+            "audio": "media/words/ep80/mount.mp3",
+            "ex_audio": "media/words/ep80/mount_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "glitch",
+            "pos": "n.",
+            "zh": "（ちょっとした）不具合；故障",
+            "ex": "A computer glitch caused the cancellations.",
+            "exzh": "コンピューターの不具合で欠航が出た。",
+            "ipa": "/ɡlɪtʃ/",
+            "audio": "media/words/ep80/glitch.mp3",
+            "ex_audio": "media/words/ep80/glitch_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "cancellation",
+            "pos": "n.",
+            "zh": "取り消し；キャンセル；欠航",
+            "ex": "The glitch caused the cancellation of many flights.",
+            "exzh": "不具合で多くの便が欠航した。",
+            "ipa": "/ˌkænsəˈleɪʃən/",
+            "audio": "media/words/ep80/cancellation.mp3",
+            "ex_audio": "media/words/ep80/cancellation_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "affect",
+            "pos": "v.",
+            "zh": "影響する",
+            "ex": "The problem is affecting multiple airlines.",
+            "exzh": "その問題は複数の航空会社に影響している。",
+            "ipa": "/əˈfɛkt/",
+            "audio": "media/words/ep80/affect.mp3",
+            "ex_audio": "media/words/ep80/affect_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "ripple",
+            "pos": "v./n.",
+            "zh": "波紋のように広がる；さざ波",
+            "ex": "Delays are rippling throughout the system.",
+            "exzh": "遅れがシステム全体に広がっている。",
+            "ipa": "/ˈrɪpəl/",
+            "audio": "media/words/ep80/ripple.mp3",
+            "ex_audio": "media/words/ep80/ripple_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "throughout",
+            "pos": "prep.",
+            "zh": "…の至る所で；…の間ずっと",
+            "ex": "Delays spread throughout the air travel system.",
+            "exzh": "遅れが航空網全体に広がった。",
+            "ipa": "/θruˈaʊt/",
+            "audio": "media/words/ep80/throughout.mp3",
+            "ex_audio": "media/words/ep80/throughout_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "authorities",
+            "pos": "n.",
+            "zh": "当局",
+            "ex": "Pressure is mounting on airport authorities.",
+            "exzh": "空港当局への圧力が高まっている。",
+            "ipa": "/əˈθɔrətiz/",
+            "audio": "media/words/ep80/authorities.mp3",
+            "ex_audio": "media/words/ep80/authorities_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "without success",
+            "pos": "phr.",
+            "zh": "うまくいかずに；成果なく",
+            "ex": "I've been trying to contact him, but without success.",
+            "exzh": "彼に連絡しようとしているが、うまくいっていない。",
+            "ipa": "/wɪˈθaʊt səkˈsɛs/",
+            "audio": "media/words/ep80/without-success.mp3",
+            "ex_audio": "media/words/ep80/without-success_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "convention center",
+            "pos": "n.",
+            "zh": "会議場；コンベンションセンター",
+            "ex": "The trade show is held at the convention center.",
+            "exzh": "見本市はコンベンションセンターで開かれる。",
+            "ipa": "/kənˈvɛnʃən ˈsɛntɚ/",
+            "audio": "media/words/ep80/convention-center.mp3",
+            "ex_audio": "media/words/ep80/convention-center_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "malfunction",
+            "pos": "n./v.",
+            "zh": "故障；正常に動かない",
+            "ex": "A computer malfunction caused the problem.",
+            "exzh": "コンピューターの故障が問題を引き起こした。",
+            "ipa": "/mælˈfʌŋkʃən/",
+            "audio": "media/words/ep80/malfunction.mp3",
+            "ex_audio": "media/words/ep80/malfunction_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "overbooking",
+            "pos": "n.",
+            "zh": "オーバーブッキング；定員以上の予約",
+            "ex": "Overbooking left some passengers without seats.",
+            "exzh": "オーバーブッキングで座席のない乗客が出た。",
+            "ipa": "/ˈoʊvɚˌbʊkɪŋ/",
+            "audio": "media/words/ep80/overbooking.mp3",
+            "ex_audio": "media/words/ep80/overbooking_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "city council",
+            "pos": "n.",
+            "zh": "市議会",
+            "ex": "The city council met last night.",
+            "exzh": "市議会は昨夜会合を開いた。",
+            "ipa": "/ˈsɪti ˈkaʊnsəl/",
+            "audio": "media/words/ep80/city-council.mp3",
+            "ex_audio": "media/words/ep80/city-council_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "renovation",
+            "pos": "n.",
+            "zh": "改装；改修；リフォーム",
+            "ex": "The lobby is closed for renovations.",
+            "exzh": "ロビーは改装のため閉まっている。",
+            "ipa": "/ˌrɛnəˈveɪʃən/",
+            "audio": "media/words/ep80/renovation.mp3",
+            "ex_audio": "media/words/ep80/renovation_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "spokesperson",
+            "pos": "n.",
+            "zh": "広報担当者；スポークスパーソン",
+            "ex": "A spokesperson for the airport made an announcement.",
+            "exzh": "空港の広報担当者が発表を行った。",
+            "ipa": "/ˈspoʊkspɚsən/",
+            "audio": "media/words/ep80/spokesperson.mp3",
+            "ex_audio": "media/words/ep80/spokesperson_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "complete",
+            "pos": "v./adj.",
+            "zh": "完了する；完全な",
+            "ex": "The renovations are expected to be completed in a year.",
+            "exzh": "改修は1年で完了する見込みだ。",
+            "ipa": "/kəmˈplit/",
+            "audio": "media/words/ep80/complete.mp3",
+            "ex_audio": "media/words/ep80/complete_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "food court",
+            "pos": "n.",
+            "zh": "フードコート",
+            "ex": "We had lunch at the food court.",
+            "exzh": "私たちはフードコートで昼食をとった。",
+            "ipa": "/fud kɔrt/",
+            "audio": "media/words/ep80/food-court.mp3",
+            "ex_audio": "media/words/ep80/food-court_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "stock market",
+            "pos": "n.",
+            "zh": "株式市場",
+            "ex": "Here are the latest stock market updates.",
+            "exzh": "最新の株式市況をお伝えします。",
+            "ipa": "/stɑk ˈmɑrkət/",
+            "audio": "media/words/ep80/stock-market.mp3",
+            "ex_audio": "media/words/ep80/stock-market_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "analysis",
+            "pos": "n.",
+            "zh": "分析",
+            "ex": "Welcome to Data Analysis 101.",
+            "exzh": "「データ分析 101」へようこそ。",
+            "ipa": "/əˈnæləsəs/",
+            "audio": "media/words/ep80/analysis.mp3",
+            "ex_audio": "media/words/ep80/analysis_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "reminder",
+            "pos": "n.",
+            "zh": "念押し；思い出させるもの",
+            "ex": "Just a reminder that the meeting starts at ten.",
+            "exzh": "念のため、会議は10時に始まる。",
+            "ipa": "/riˈmaɪndɚ/",
+            "audio": "media/words/ep80/reminder.mp3",
+            "ex_audio": "media/words/ep80/reminder_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "webinar",
+            "pos": "n.",
+            "zh": "ウェビナー；オンライン講座",
+            "ex": "If you complete this webinar, you will receive a gift card.",
+            "exzh": "このウェビナーを修了するとギフトカードがもらえる。",
+            "ipa": "/ˈwɛbɪnɚ/",
+            "audio": "media/words/ep80/webinar.mp3",
+            "ex_audio": "media/words/ep80/webinar_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "gift card",
+            "pos": "n.",
+            "zh": "ギフトカード",
+            "ex": "You'll receive a gift card to the coffee shop.",
+            "exzh": "コーヒーショップのギフトカードがもらえる。",
+            "ipa": "/ɡɪft kɑrd/",
+            "audio": "media/words/ep80/gift-card.mp3",
+            "ex_audio": "media/words/ep80/gift-card_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "adjust",
+            "pos": "v.",
+            "zh": "調整する；直す；慣れる",
+            "ex": "Adjust the column titles in your spreadsheet.",
+            "exzh": "スプレッドシートの列見出しを直してください。",
+            "ipa": "/əˈdʒʌst/",
+            "audio": "media/words/ep80/adjust.mp3",
+            "ex_audio": "media/words/ep80/adjust_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "inventory",
+            "pos": "n.",
+            "zh": "在庫；在庫一覧；棚卸し",
+            "ex": "We complete a monthly inventory.",
+            "exzh": "毎月棚卸しをする。",
+            "ipa": "/ˌɪnvənˈtɔri/",
+            "audio": "media/words/ep80/inventory.mp3",
+            "ex_audio": "media/words/ep80/inventory_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "certificate",
+            "pos": "n.",
+            "zh": "証明書；修了証",
+            "ex": "You will receive a certificate of completion.",
+            "exzh": "修了証がもらえる。",
+            "ipa": "/sɚˈtɪfɪkət/",
+            "audio": "media/words/ep80/certificate.mp3",
+            "ex_audio": "media/words/ep80/certificate_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "experienced",
+            "pos": "adj.",
+            "zh": "経験豊富な；熟練した",
+            "ex": "She is an experienced traveler.",
+            "exzh": "彼女は旅慣れた人だ。",
+            "ipa": "/ɪkˈspɪriənst/",
+            "audio": "media/words/ep80/experienced.mp3",
+            "ex_audio": "media/words/ep80/experienced_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "knowledgeable",
+            "pos": "adj.",
+            "zh": "知識が豊富な；詳しい",
+            "ex": "The guides are friendly and knowledgeable.",
+            "exzh": "ガイドは親切で知識が豊富だ。",
+            "ipa": "/ˈnɑlədʒəbəl/",
+            "audio": "media/words/ep80/knowledgeable.mp3",
+            "ex_audio": "media/words/ep80/knowledgeable_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "landmark",
+            "pos": "n.",
+            "zh": "名所；目印になる建物",
+            "ex": "You'll see every important landmark in the city.",
+            "exzh": "街の主な名所をすべて見られる。",
+            "ipa": "/ˈlændˌmɑrk/",
+            "audio": "media/words/ep80/landmark.mp3",
+            "ex_audio": "media/words/ep80/landmark_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "reasonable",
+            "pos": "adj.",
+            "zh": "手頃な；妥当な；合理的な",
+            "ex": "The tour is offered at a very reasonable cost.",
+            "exzh": "そのツアーはとても手頃な料金だ。",
+            "ipa": "/ˈrizənəbəl/",
+            "audio": "media/words/ep80/reasonable.mp3",
+            "ex_audio": "media/words/ep80/reasonable_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "definitely",
+            "pos": "adv.",
+            "zh": "確かに；絶対に",
+            "ex": "We definitely need to plan for bad weather.",
+            "exzh": "悪天候に備える必要が絶対にある。",
+            "ipa": "/ˈdɛfənətli/",
+            "audio": "media/words/ep80/definitely.mp3",
+            "ex_audio": "media/words/ep80/definitely_ex.mp3",
+            "highlight": false,
+            "review": true
+          }
+        ],
+        "has_words": true
+      }
+    },
+    "poster": "media/ep80_cover.png",
+    "theme_ja": "苦手分野特集⑪：Part 4 の2セットを1文ずつ精聴 · Test 3 Part 4 の追加練習 · Part 7 レビューのやり直し",
+    "words": [
+      {
+        "word": "report live",
+        "pos": "phr.",
+        "zh": "现场直播报道",
+        "ex": "I'm reporting live from the airport.",
+        "exzh": "我正在机场做现场报道。",
+        "ipa": "/riˈpɔrt laɪv/",
+        "audio": "media/words/ep80/report-live.mp3",
+        "ex_audio": "media/words/ep80/report-live_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "mount",
+        "pos": "v.",
+        "zh": "增加；累积；登上",
+        "ex": "Travel delays are mounting this evening.",
+        "exzh": "今晚出行延误越来越多。",
+        "ipa": "/maʊnt/",
+        "audio": "media/words/ep80/mount.mp3",
+        "ex_audio": "media/words/ep80/mount_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "glitch",
+        "pos": "n.",
+        "zh": "小故障；小毛病",
+        "ex": "A computer glitch caused the cancellations.",
+        "exzh": "电脑故障导致了航班取消。",
+        "ipa": "/ɡlɪtʃ/",
+        "audio": "media/words/ep80/glitch.mp3",
+        "ex_audio": "media/words/ep80/glitch_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "cancellation",
+        "pos": "n.",
+        "zh": "取消",
+        "ex": "The glitch caused the cancellation of many flights.",
+        "exzh": "故障导致很多航班取消。",
+        "ipa": "/ˌkænsəˈleɪʃən/",
+        "audio": "media/words/ep80/cancellation.mp3",
+        "ex_audio": "media/words/ep80/cancellation_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "affect",
+        "pos": "v.",
+        "zh": "影响",
+        "ex": "The problem is affecting multiple airlines.",
+        "exzh": "这个问题正在影响多家航空公司。",
+        "ipa": "/əˈfɛkt/",
+        "audio": "media/words/ep80/affect.mp3",
+        "ex_audio": "media/words/ep80/affect_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "ripple",
+        "pos": "v./n.",
+        "zh": "像涟漪一样扩散；涟漪",
+        "ex": "Delays are rippling throughout the system.",
+        "exzh": "延误在整个系统里扩散。",
+        "ipa": "/ˈrɪpəl/",
+        "audio": "media/words/ep80/ripple.mp3",
+        "ex_audio": "media/words/ep80/ripple_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "throughout",
+        "pos": "prep.",
+        "zh": "遍及；在整个……期间",
+        "ex": "Delays spread throughout the air travel system.",
+        "exzh": "延误扩散到整个航空系统。",
+        "ipa": "/θruˈaʊt/",
+        "audio": "media/words/ep80/throughout.mp3",
+        "ex_audio": "media/words/ep80/throughout_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "authorities",
+        "pos": "n.",
+        "zh": "当局；主管部门",
+        "ex": "Pressure is mounting on airport authorities.",
+        "exzh": "机场当局的压力越来越大。",
+        "ipa": "/əˈθɔrətiz/",
+        "audio": "media/words/ep80/authorities.mp3",
+        "ex_audio": "media/words/ep80/authorities_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "without success",
+        "pos": "phr.",
+        "zh": "没有成功；徒劳",
+        "ex": "I've been trying to contact him, but without success.",
+        "exzh": "我一直想联系他，但没有成功。",
+        "ipa": "/wɪˈθaʊt səkˈsɛs/",
+        "audio": "media/words/ep80/without-success.mp3",
+        "ex_audio": "media/words/ep80/without-success_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "convention center",
+        "pos": "n.",
+        "zh": "会展中心；会议中心",
+        "ex": "The trade show is held at the convention center.",
+        "exzh": "展销会在会展中心举行。",
+        "ipa": "/kənˈvɛnʃən ˈsɛntɚ/",
+        "audio": "media/words/ep80/convention-center.mp3",
+        "ex_audio": "media/words/ep80/convention-center_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "malfunction",
+        "pos": "n./v.",
+        "zh": "故障；出故障",
+        "ex": "A computer malfunction caused the problem.",
+        "exzh": "电脑故障造成了这个问题。",
+        "ipa": "/mælˈfʌŋkʃən/",
+        "audio": "media/words/ep80/malfunction.mp3",
+        "ex_audio": "media/words/ep80/malfunction_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "overbooking",
+        "pos": "n.",
+        "zh": "超额预订",
+        "ex": "Overbooking left some passengers without seats.",
+        "exzh": "超额预订让一些乘客没有座位。",
+        "ipa": "/ˈoʊvɚˌbʊkɪŋ/",
+        "audio": "media/words/ep80/overbooking.mp3",
+        "ex_audio": "media/words/ep80/overbooking_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "city council",
+        "pos": "n.",
+        "zh": "市议会",
+        "ex": "The city council met last night.",
+        "exzh": "市议会昨晚开了会。",
+        "ipa": "/ˈsɪti ˈkaʊnsəl/",
+        "audio": "media/words/ep80/city-council.mp3",
+        "ex_audio": "media/words/ep80/city-council_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "renovation",
+        "pos": "n.",
+        "zh": "翻修；装修；整修",
+        "ex": "The lobby is closed for renovations.",
+        "exzh": "大堂因翻修关闭了。",
+        "ipa": "/ˌrɛnəˈveɪʃən/",
+        "audio": "media/words/ep80/renovation.mp3",
+        "ex_audio": "media/words/ep80/renovation_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "spokesperson",
+        "pos": "n.",
+        "zh": "发言人",
+        "ex": "A spokesperson for the airport made an announcement.",
+        "exzh": "机场的一位发言人发布了消息。",
+        "ipa": "/ˈspoʊkspɚsən/",
+        "audio": "media/words/ep80/spokesperson.mp3",
+        "ex_audio": "media/words/ep80/spokesperson_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "complete",
+        "pos": "v./adj.",
+        "zh": "完成；完整的",
+        "ex": "The renovations are expected to be completed in a year.",
+        "exzh": "翻修预计一年内完成。",
+        "ipa": "/kəmˈplit/",
+        "audio": "media/words/ep80/complete.mp3",
+        "ex_audio": "media/words/ep80/complete_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "food court",
+        "pos": "n.",
+        "zh": "美食广场",
+        "ex": "We had lunch at the food court.",
+        "exzh": "我们在美食广场吃了午饭。",
+        "ipa": "/fud kɔrt/",
+        "audio": "media/words/ep80/food-court.mp3",
+        "ex_audio": "media/words/ep80/food-court_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "stock market",
+        "pos": "n.",
+        "zh": "股票市场",
+        "ex": "Here are the latest stock market updates.",
+        "exzh": "下面是最新的股市行情。",
+        "ipa": "/stɑk ˈmɑrkət/",
+        "audio": "media/words/ep80/stock-market.mp3",
+        "ex_audio": "media/words/ep80/stock-market_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "analysis",
+        "pos": "n.",
+        "zh": "分析",
+        "ex": "Welcome to Data Analysis 101.",
+        "exzh": "欢迎来到数据分析 101。",
+        "ipa": "/əˈnæləsəs/",
+        "audio": "media/words/ep80/analysis.mp3",
+        "ex_audio": "media/words/ep80/analysis_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "reminder",
+        "pos": "n.",
+        "zh": "提醒；提示",
+        "ex": "Just a reminder that the meeting starts at ten.",
+        "exzh": "提醒一下，会议十点开始。",
+        "ipa": "/riˈmaɪndɚ/",
+        "audio": "media/words/ep80/reminder.mp3",
+        "ex_audio": "media/words/ep80/reminder_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "webinar",
+        "pos": "n.",
+        "zh": "网络研讨会；在线讲座",
+        "ex": "If you complete this webinar, you will receive a gift card.",
+        "exzh": "完成这次网络研讨会，就能得到礼品卡。",
+        "ipa": "/ˈwɛbɪnɚ/",
+        "audio": "media/words/ep80/webinar.mp3",
+        "ex_audio": "media/words/ep80/webinar_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "gift card",
+        "pos": "n.",
+        "zh": "礼品卡",
+        "ex": "You'll receive a gift card to the coffee shop.",
+        "exzh": "你会得到一张咖啡店的礼品卡。",
+        "ipa": "/ɡɪft kɑrd/",
+        "audio": "media/words/ep80/gift-card.mp3",
+        "ex_audio": "media/words/ep80/gift-card_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "adjust",
+        "pos": "v.",
+        "zh": "调整；适应",
+        "ex": "Adjust the column titles in your spreadsheet.",
+        "exzh": "调整你电子表格里的列标题。",
+        "ipa": "/əˈdʒʌst/",
+        "audio": "media/words/ep80/adjust.mp3",
+        "ex_audio": "media/words/ep80/adjust_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "inventory",
+        "pos": "n.",
+        "zh": "库存；存货清单",
+        "ex": "We complete a monthly inventory.",
+        "exzh": "我们每月盘点一次库存。",
+        "ipa": "/ˌɪnvənˈtɔri/",
+        "audio": "media/words/ep80/inventory.mp3",
+        "ex_audio": "media/words/ep80/inventory_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "certificate",
+        "pos": "n.",
+        "zh": "证书",
+        "ex": "You will receive a certificate of completion.",
+        "exzh": "你会得到一份结业证书。",
+        "ipa": "/sɚˈtɪfɪkət/",
+        "audio": "media/words/ep80/certificate.mp3",
+        "ex_audio": "media/words/ep80/certificate_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "experienced",
+        "pos": "adj.",
+        "zh": "有经验的",
+        "ex": "She is an experienced traveler.",
+        "exzh": "她是一位有经验的旅行者。",
+        "ipa": "/ɪkˈspɪriənst/",
+        "audio": "media/words/ep80/experienced.mp3",
+        "ex_audio": "media/words/ep80/experienced_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "knowledgeable",
+        "pos": "adj.",
+        "zh": "知识丰富的；很懂行的",
+        "ex": "The guides are friendly and knowledgeable.",
+        "exzh": "导游们友好又懂行。",
+        "ipa": "/ˈnɑlədʒəbəl/",
+        "audio": "media/words/ep80/knowledgeable.mp3",
+        "ex_audio": "media/words/ep80/knowledgeable_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "landmark",
+        "pos": "n.",
+        "zh": "地标；名胜",
+        "ex": "You'll see every important landmark in the city.",
+        "exzh": "你会看到城里每一个重要的地标。",
+        "ipa": "/ˈlændˌmɑrk/",
+        "audio": "media/words/ep80/landmark.mp3",
+        "ex_audio": "media/words/ep80/landmark_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "reasonable",
+        "pos": "adj.",
+        "zh": "合理的；价格公道的",
+        "ex": "The tour is offered at a very reasonable cost.",
+        "exzh": "这个旅游团的价格非常公道。",
+        "ipa": "/ˈrizənəbəl/",
+        "audio": "media/words/ep80/reasonable.mp3",
+        "ex_audio": "media/words/ep80/reasonable_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "definitely",
+        "pos": "adv.",
+        "zh": "一定；肯定；确实",
+        "ex": "We definitely need to plan for bad weather.",
+        "exzh": "我们一定得为坏天气做准备。",
+        "ipa": "/ˈdɛfənətli/",
+        "audio": "media/words/ep80/definitely.mp3",
+        "ex_audio": "media/words/ep80/definitely_ex.mp3",
+        "highlight": false,
+        "review": true
+      }
+    ]
+  },
+  {
     "number": 79,
     "theme": "错题薄弱项专题⑩：Part 3 三组 · Part 4 一组 逐句精听 · Part 7 邮件重做（Test 1）",
     "date": "2026-11-30",
