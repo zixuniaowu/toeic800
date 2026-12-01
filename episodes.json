@@ -1,5 +1,1070 @@
 [
   {
+    "number": 81,
+    "theme": "薄弱项专题⑫：原因题与“接下来做什么” · Test 2/3 Part 3/4 四组逐句精听 · Part 7 加练",
+    "date": "2026-12-02",
+    "duration_sec": 3080.9,
+    "segments": [
+      {
+        "title": "1. Part 3/4 薄弱项加练（Test 3 Q47–49 · Q32–34 · Q50–52 · Test 2 Q86–88 · 逐句精听）",
+        "start": 0.0,
+        "length": 2013.8
+      },
+      {
+        "title": "2. Part 7 加练（Test 3 Q164–167 线上聊天）",
+        "start": 2013.8,
+        "length": 461.14
+      },
+      {
+        "title": "3. 本期 32 词总复习 · 拼读",
+        "start": 2474.94,
+        "length": 605.94
+      }
+    ],
+    "highlight_words": [
+      {
+        "word": "interrupt",
+        "zh": "打断；中断"
+      },
+      {
+        "word": "reimburse",
+        "zh": "报销；偿还"
+      },
+      {
+        "word": "layover",
+        "zh": "中途停留；转机等候"
+      },
+      {
+        "word": "go over",
+        "zh": "仔细查看；过一遍"
+      },
+      {
+        "word": "kick up",
+        "zh": "扬起；激起"
+      }
+    ],
+    "review_words": [
+      {
+        "word": "business trip",
+        "zh": "出差"
+      },
+      {
+        "word": "interrupt",
+        "zh": "打断；中断"
+      },
+      {
+        "word": "mobile application",
+        "zh": "手机应用；移动应用"
+      },
+      {
+        "word": "progress",
+        "zh": "进度；进展；进步"
+      },
+      {
+        "word": "participant",
+        "zh": "参与者；参加者"
+      },
+      {
+        "word": "intern",
+        "zh": "实习生"
+      },
+      {
+        "word": "practical",
+        "zh": "实际的；实用的"
+      },
+      {
+        "word": "coordinate",
+        "zh": "协调；统筹"
+      },
+      {
+        "word": "commute",
+        "zh": "通勤；上下班路程"
+      },
+      {
+        "word": "reimburse",
+        "zh": "报销；偿还"
+      },
+      {
+        "word": "law firm",
+        "zh": "律师事务所"
+      },
+      {
+        "word": "real estate",
+        "zh": "房地产；不动产"
+      },
+      {
+        "word": "layover",
+        "zh": "中途停留；转机等候"
+      },
+      {
+        "word": "recommendation",
+        "zh": "推荐；建议"
+      },
+      {
+        "word": "crew",
+        "zh": "机组人员；全体工作人员"
+      },
+      {
+        "word": "line up",
+        "zh": "排队；排成一行"
+      },
+      {
+        "word": "baggage handler",
+        "zh": "行李搬运员"
+      },
+      {
+        "word": "sightseeing",
+        "zh": "观光；游览"
+      },
+      {
+        "word": "checkpoint",
+        "zh": "检查站；关卡"
+      },
+      {
+        "word": "closure",
+        "zh": "关闭；封闭"
+      },
+      {
+        "word": "representative",
+        "zh": "代表；代理人"
+      },
+      {
+        "word": "input",
+        "zh": "意见；建议；输入"
+      },
+      {
+        "word": "go over",
+        "zh": "仔细查看；过一遍"
+      },
+      {
+        "word": "handout",
+        "zh": "讲义；分发的资料"
+      },
+      {
+        "word": "imply",
+        "zh": "暗示；意味着"
+      },
+      {
+        "word": "rendering",
+        "zh": "效果图；表现；演奏"
+      },
+      {
+        "word": "reliable",
+        "zh": "可靠的；可信赖的"
+      },
+      {
+        "word": "go out of business",
+        "zh": "倒闭；停业"
+      },
+      {
+        "word": "kick up",
+        "zh": "扬起；激起"
+      },
+      {
+        "word": "disappointed",
+        "zh": "失望的；遗憾的"
+      },
+      {
+        "word": "disclose",
+        "zh": "透露；公开"
+      },
+      {
+        "word": "get in touch with",
+        "zh": "与联系"
+      }
+    ],
+    "video": "https://zixuniaowu.github.io/toeic800-media6/ep81.mp4",
+    "script_pdf": "media/ep81_script.pdf",
+    "source_video": "ep81.mp4",
+    "languages": {
+      "zh": {
+        "label": "中文版",
+        "page": "ep81.html",
+        "video": "https://zixuniaowu.github.io/toeic800-media6/ep81.mp4",
+        "script_pdf": "media/ep81_script.pdf",
+        "duration_sec": 3080.9,
+        "theme": "薄弱项专题⑫：原因题与“接下来做什么” · Test 2/3 Part 3/4 四组逐句精听 · Part 7 加练",
+        "segments": [
+          {
+            "title": "1. Part 3/4 薄弱项加练（Test 3 Q47–49 · Q32–34 · Q50–52 · Test 2 Q86–88 · 逐句精听）",
+            "start": 0.0,
+            "length": 2013.8
+          },
+          {
+            "title": "2. Part 7 加练（Test 3 Q164–167 线上聊天）",
+            "start": 2013.8,
+            "length": 461.14
+          },
+          {
+            "title": "3. 本期 32 词总复习 · 拼读",
+            "start": 2474.94,
+            "length": 605.94
+          }
+        ],
+        "has_words": true
+      },
+      "ja": {
+        "label": "日本語版",
+        "page": "ep81ja.html",
+        "video": "https://zixuniaowu.github.io/toeic800-media6/ep81ja.mp4",
+        "script_pdf": "media/ep81ja_script.pdf",
+        "duration_sec": 3886.6,
+        "theme": "苦手分野特集⑫：理由の問題と「次に何をするか」 · Test 2/3 Part 3/4 の4セットを1文ずつ精聴 · Part 7 の追加練習",
+        "segments": [
+          {
+            "title": "1. Part 3/4 苦手分野の追加練習（Test 3 Q47–49 · Q32–34 · Q50–52 · Test 2 Q86–88 · 1文ずつ精聴）",
+            "start": 0.0,
+            "length": 2667.87
+          },
+          {
+            "title": "2. Part 7 の追加練習（Test 3 Q164–167 オンラインチャット）",
+            "start": 2667.87,
+            "length": 561.7
+          },
+          {
+            "title": "3. 今回の 32 語総復習 · スペル",
+            "start": 3229.58,
+            "length": 657.06
+          }
+        ],
+        "poster": "media/ep81ja_cover.png",
+        "highlight_words": [
+          {
+            "word": "interrupt",
+            "zh": "中断する；さえぎる"
+          },
+          {
+            "word": "reimburse",
+            "zh": "払い戻す；弁済する"
+          },
+          {
+            "word": "layover",
+            "zh": "乗り継ぎ待ち；途中滞在"
+          },
+          {
+            "word": "go over",
+            "zh": "目を通す；見直す"
+          },
+          {
+            "word": "kick up",
+            "zh": "舞い上げる；巻き上げる"
+          }
+        ],
+        "review_words": [],
+        "words_meta": [
+          "business trip",
+          "interrupt",
+          "mobile application",
+          "progress",
+          "participant",
+          "intern",
+          "practical",
+          "coordinate",
+          "commute",
+          "reimburse",
+          "law firm",
+          "real estate",
+          "layover",
+          "recommendation",
+          "crew",
+          "line up",
+          "baggage handler",
+          "sightseeing",
+          "checkpoint",
+          "closure",
+          "representative",
+          "input",
+          "go over",
+          "handout",
+          "imply",
+          "rendering",
+          "reliable",
+          "go out of business",
+          "kick up",
+          "disappointed",
+          "disclose",
+          "get in touch with"
+        ],
+        "words": [
+          {
+            "word": "business trip",
+            "pos": "n.",
+            "zh": "出張",
+            "ex": "I'm leaving on a business trip next week.",
+            "exzh": "来週、出張に行く。",
+            "ipa": "/ˈbɪznəs trɪp/",
+            "audio": "media/words/ep81/business-trip.mp3",
+            "ex_audio": "media/words/ep81/business-trip_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "interrupt",
+            "pos": "v.",
+            "zh": "中断する；さえぎる",
+            "ex": "I don't want my training to be interrupted.",
+            "exzh": "トレーニングを中断したくない。",
+            "ipa": "/ˌɪntɚˈʌpt/",
+            "audio": "media/words/ep81/interrupt.mp3",
+            "ex_audio": "media/words/ep81/interrupt_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "mobile application",
+            "pos": "n.",
+            "zh": "モバイルアプリ",
+            "ex": "You can mark your progress on the mobile application.",
+            "exzh": "モバイルアプリで進み具合を記録できる。",
+            "ipa": "/ˈmoʊbəl ˌæpləˈkeɪʃən/",
+            "audio": "media/words/ep81/mobile-application.mp3",
+            "ex_audio": "media/words/ep81/mobile-application_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "progress",
+            "pos": "n./v.",
+            "zh": "進み具合；進歩；進む",
+            "ex": "You can mark your progress there.",
+            "exzh": "そこで進み具合を記録できる。",
+            "ipa": "/ˈprɑˌɡrɛs/",
+            "audio": "media/words/ep81/progress.mp3",
+            "ex_audio": "media/words/ep81/progress_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "participant",
+            "pos": "n.",
+            "zh": "参加者",
+            "ex": "The program needs more participants.",
+            "exzh": "そのプログラムにはもっと参加者が必要だ。",
+            "ipa": "/pɑrˈtɪsəpənt/",
+            "audio": "media/words/ep81/participant.mp3",
+            "ex_audio": "media/words/ep81/participant_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "intern",
+            "pos": "n.",
+            "zh": "インターン；実習生",
+            "ex": "Will you be hiring any interns this summer?",
+            "exzh": "今年の夏はインターンを採用しますか。",
+            "ipa": "/ˈɪntɚn/",
+            "audio": "media/words/ep81/intern.mp3",
+            "ex_audio": "media/words/ep81/intern_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "practical",
+            "pos": "adj.",
+            "zh": "実際的な；実用的な",
+            "ex": "I'd like to get some practical experience.",
+            "exzh": "実務経験を積みたい。",
+            "ipa": "/ˈpræktəkəl/",
+            "audio": "media/words/ep81/practical.mp3",
+            "ex_audio": "media/words/ep81/practical_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "coordinate",
+            "pos": "v.",
+            "zh": "調整する；取りまとめる",
+            "ex": "He coordinates the program.",
+            "exzh": "彼がそのプログラムを取りまとめている。",
+            "ipa": "/koʊˈɔrdənət/",
+            "audio": "media/words/ep81/coordinate.mp3",
+            "ex_audio": "media/words/ep81/coordinate_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "commute",
+            "pos": "v./n.",
+            "zh": "通勤する；通勤",
+            "ex": "Will the costs of commuting be reimbursed?",
+            "exzh": "通勤費は払い戻されますか。",
+            "ipa": "/kəˈmjut/",
+            "audio": "media/words/ep81/commute.mp3",
+            "ex_audio": "media/words/ep81/commute_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "reimburse",
+            "pos": "v.",
+            "zh": "払い戻す；弁済する",
+            "ex": "Travel expenses will be reimbursed.",
+            "exzh": "出張費は払い戻される。",
+            "ipa": "/ˌriɪmˈbɝs/",
+            "audio": "media/words/ep81/reimburse.mp3",
+            "ex_audio": "media/words/ep81/reimburse_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "law firm",
+            "pos": "n.",
+            "zh": "法律事務所",
+            "ex": "She works at a law firm downtown.",
+            "exzh": "彼女は中心街の法律事務所で働いている。",
+            "ipa": "/lɔ fɝm/",
+            "audio": "media/words/ep81/law-firm.mp3",
+            "ex_audio": "media/words/ep81/law-firm_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "real estate",
+            "pos": "n.",
+            "zh": "不動産",
+            "ex": "He works at a real estate agency.",
+            "exzh": "彼は不動産会社で働いている。",
+            "ipa": "/ril ɪˈsteɪt/",
+            "audio": "media/words/ep81/real-estate.mp3",
+            "ex_audio": "media/words/ep81/real-estate_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "layover",
+            "pos": "n.",
+            "zh": "乗り継ぎ待ち；途中滞在",
+            "ex": "I have a long layover in Springfield.",
+            "exzh": "Springfield で長い乗り継ぎ待ちがある。",
+            "ipa": "/ˈleɪˌoʊvɚ/",
+            "audio": "media/words/ep81/layover.mp3",
+            "ex_audio": "media/words/ep81/layover_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "recommendation",
+            "pos": "n.",
+            "zh": "推薦；おすすめ",
+            "ex": "Thanks for the recommendation.",
+            "exzh": "おすすめをありがとう。",
+            "ipa": "/ˌrɛkəmənˈdeɪʃən/",
+            "audio": "media/words/ep81/recommendation.mp3",
+            "ex_audio": "media/words/ep81/recommendation_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "crew",
+            "pos": "n.",
+            "zh": "乗務員；乗組員",
+            "ex": "My crew is lining up to go through security.",
+            "exzh": "乗務員たちが保安検査を通るために並んでいる。",
+            "ipa": "/kru/",
+            "audio": "media/words/ep81/crew.mp3",
+            "ex_audio": "media/words/ep81/crew_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "line up",
+            "pos": "phr.",
+            "zh": "並ぶ；列を作る",
+            "ex": "Passengers lined up at the gate.",
+            "exzh": "乗客がゲートに並んだ。",
+            "ipa": "/laɪn ʌp/",
+            "audio": "media/words/ep81/line-up.mp3",
+            "ex_audio": "media/words/ep81/line-up_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "baggage handler",
+            "pos": "n.",
+            "zh": "手荷物係",
+            "ex": "The baggage handlers loaded the suitcases.",
+            "exzh": "手荷物係がスーツケースを積み込んだ。",
+            "ipa": "/ˈbæɡədʒ ˈhændlɚ/",
+            "audio": "media/words/ep81/baggage-handler.mp3",
+            "ex_audio": "media/words/ep81/baggage-handler_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "sightseeing",
+            "pos": "n.",
+            "zh": "観光",
+            "ex": "We went sightseeing in the city.",
+            "exzh": "私たちは街を観光した。",
+            "ipa": "/ˈsaɪtˈsiɪŋ/",
+            "audio": "media/words/ep81/sightseeing.mp3",
+            "ex_audio": "media/words/ep81/sightseeing_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "checkpoint",
+            "pos": "n.",
+            "zh": "検問所；チェックポイント",
+            "ex": "Please go through the security checkpoint.",
+            "exzh": "保安検査場を通ってください。",
+            "ipa": "/ˈtʃɛkˌpɔɪnt/",
+            "audio": "media/words/ep81/checkpoint.mp3",
+            "ex_audio": "media/words/ep81/checkpoint_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "closure",
+            "pos": "n.",
+            "zh": "閉鎖",
+            "ex": "The proposed closure of Main Street will be discussed.",
+            "exzh": "Main Street の閉鎖案が話し合われる。",
+            "ipa": "/ˈkloʊʒɚ/",
+            "audio": "media/words/ep81/closure.mp3",
+            "ex_audio": "media/words/ep81/closure_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "representative",
+            "pos": "n.",
+            "zh": "代表者；担当者",
+            "ex": "As government representatives, we have a responsibility.",
+            "exzh": "行政の代表として、私たちには責任がある。",
+            "ipa": "/ˌrɛprəˈzɛntətɪv/",
+            "audio": "media/words/ep81/representative.mp3",
+            "ex_audio": "media/words/ep81/representative_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "input",
+            "pos": "n.",
+            "zh": "意見；助言；入力",
+            "ex": "We need input from all high-ranking officials.",
+            "exzh": "すべての幹部の意見が必要だ。",
+            "ipa": "/ˈɪnˌpʊt/",
+            "audio": "media/words/ep81/input.mp3",
+            "ex_audio": "media/words/ep81/input_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "go over",
+            "pos": "phr.",
+            "zh": "目を通す；見直す",
+            "ex": "Tonight we'll go over the budget figures.",
+            "exzh": "今夜は予算の数字を確認する。",
+            "ipa": "/ɡoʊ ˈoʊvɚ/",
+            "audio": "media/words/ep81/go-over.mp3",
+            "ex_audio": "media/words/ep81/go-over_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "handout",
+            "pos": "n.",
+            "zh": "配布資料；プリント",
+            "ex": "The handouts are on the table by the door.",
+            "exzh": "配布資料はドアのそばのテーブルにある。",
+            "ipa": "/ˈhænˌdaʊt/",
+            "audio": "media/words/ep81/handout.mp3",
+            "ex_audio": "media/words/ep81/handout_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "imply",
+            "pos": "v.",
+            "zh": "ほのめかす；暗に示す",
+            "ex": "What does the speaker imply?",
+            "exzh": "話し手は何をほのめかしているか。",
+            "ipa": "/ˌɪmˈplaɪ/",
+            "audio": "media/words/ep81/imply.mp3",
+            "ex_audio": "media/words/ep81/imply_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "rendering",
+            "pos": "n.",
+            "zh": "完成予想図；表現；演奏",
+            "ex": "They looked at some architectural renderings.",
+            "exzh": "彼らは建築の完成予想図を見た。",
+            "ipa": "/ˈrɛndɚɪŋ/",
+            "audio": "media/words/ep81/rendering.mp3",
+            "ex_audio": "media/words/ep81/rendering_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "reliable",
+            "pos": "adj.",
+            "zh": "信頼できる；頼りになる",
+            "ex": "Do you know of any reliable window washers?",
+            "exzh": "信頼できる窓清掃業者を知りませんか。",
+            "ipa": "/rɪˈlaɪəbəl/",
+            "audio": "media/words/ep81/reliable.mp3",
+            "ex_audio": "media/words/ep81/reliable_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "go out of business",
+            "pos": "phr.",
+            "zh": "廃業する；倒産する",
+            "ex": "It seems the company has gone out of business.",
+            "exzh": "その会社は廃業したようだ。",
+            "ipa": "/ɡoʊ aʊt əv ˈbɪznəs/",
+            "audio": "media/words/ep81/go-out-of-business.mp3",
+            "ex_audio": "media/words/ep81/go-out-of-business_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "kick up",
+            "pos": "phr.",
+            "zh": "舞い上げる；巻き上げる",
+            "ex": "The construction has kicked up a lot of dust.",
+            "exzh": "工事でほこりがたくさん舞っている。",
+            "ipa": "/kɪk ʌp/",
+            "audio": "media/words/ep81/kick-up.mp3",
+            "ex_audio": "media/words/ep81/kick-up_ex.mp3",
+            "highlight": true,
+            "review": true
+          },
+          {
+            "word": "disappointed",
+            "pos": "adj.",
+            "zh": "がっかりした；残念に思う",
+            "ex": "He is disappointed to learn the news.",
+            "exzh": "彼はその知らせを聞いてがっかりしている。",
+            "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+            "audio": "media/words/ep81/disappointed.mp3",
+            "ex_audio": "media/words/ep81/disappointed_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "disclose",
+            "pos": "v.",
+            "zh": "明かす；公開する",
+            "ex": "He cannot disclose a confidential source.",
+            "exzh": "彼は内密の情報源を明かせない。",
+            "ipa": "/dɪsˈkloʊz/",
+            "audio": "media/words/ep81/disclose.mp3",
+            "ex_audio": "media/words/ep81/disclose_ex.mp3",
+            "highlight": false,
+            "review": true
+          },
+          {
+            "word": "get in touch with",
+            "pos": "phr.",
+            "zh": "…と連絡を取る",
+            "ex": "I'll get in touch with him right away.",
+            "exzh": "すぐに彼に連絡します。",
+            "ipa": "/ɡɛt ɪn tʌtʃ wɪð/",
+            "audio": "media/words/ep81/get-in-touch-with.mp3",
+            "ex_audio": "media/words/ep81/get-in-touch-with_ex.mp3",
+            "highlight": false,
+            "review": true
+          }
+        ],
+        "has_words": true
+      }
+    },
+    "poster": "media/ep81_cover.png",
+    "a4_pdf": "media/ep81_a4.pdf",
+    "theme_ja": "苦手分野特集⑫：理由の問題と「次に何をするか」 · Test 2/3 Part 3/4 の4セットを1文ずつ精聴 · Part 7 の追加練習",
+    "words": [
+      {
+        "word": "business trip",
+        "pos": "n.",
+        "zh": "出差",
+        "ex": "I'm leaving on a business trip next week.",
+        "exzh": "我下星期要出差。",
+        "ipa": "/ˈbɪznəs trɪp/",
+        "audio": "media/words/ep81/business-trip.mp3",
+        "ex_audio": "media/words/ep81/business-trip_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "interrupt",
+        "pos": "v.",
+        "zh": "打断；中断",
+        "ex": "I don't want my training to be interrupted.",
+        "exzh": "我不想让训练被打断。",
+        "ipa": "/ˌɪntɚˈʌpt/",
+        "audio": "media/words/ep81/interrupt.mp3",
+        "ex_audio": "media/words/ep81/interrupt_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "mobile application",
+        "pos": "n.",
+        "zh": "手机应用；移动应用",
+        "ex": "You can mark your progress on the mobile application.",
+        "exzh": "你可以在手机应用上记录进度。",
+        "ipa": "/ˈmoʊbəl ˌæpləˈkeɪʃən/",
+        "audio": "media/words/ep81/mobile-application.mp3",
+        "ex_audio": "media/words/ep81/mobile-application_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "progress",
+        "pos": "n./v.",
+        "zh": "进度；进展；进步",
+        "ex": "You can mark your progress there.",
+        "exzh": "你可以在那里记录进度。",
+        "ipa": "/ˈprɑˌɡrɛs/",
+        "audio": "media/words/ep81/progress.mp3",
+        "ex_audio": "media/words/ep81/progress_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "participant",
+        "pos": "n.",
+        "zh": "参与者；参加者",
+        "ex": "The program needs more participants.",
+        "exzh": "这个项目需要更多参与者。",
+        "ipa": "/pɑrˈtɪsəpənt/",
+        "audio": "media/words/ep81/participant.mp3",
+        "ex_audio": "media/words/ep81/participant_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "intern",
+        "pos": "n.",
+        "zh": "实习生",
+        "ex": "Will you be hiring any interns this summer?",
+        "exzh": "你们今年夏天会招实习生吗？",
+        "ipa": "/ˈɪntɚn/",
+        "audio": "media/words/ep81/intern.mp3",
+        "ex_audio": "media/words/ep81/intern_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "practical",
+        "pos": "adj.",
+        "zh": "实际的；实用的",
+        "ex": "I'd like to get some practical experience.",
+        "exzh": "我想积累一些实际经验。",
+        "ipa": "/ˈpræktəkəl/",
+        "audio": "media/words/ep81/practical.mp3",
+        "ex_audio": "media/words/ep81/practical_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "coordinate",
+        "pos": "v.",
+        "zh": "协调；统筹",
+        "ex": "He coordinates the program.",
+        "exzh": "他负责协调这个项目。",
+        "ipa": "/koʊˈɔrdənət/",
+        "audio": "media/words/ep81/coordinate.mp3",
+        "ex_audio": "media/words/ep81/coordinate_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "commute",
+        "pos": "v./n.",
+        "zh": "通勤；上下班路程",
+        "ex": "Will the costs of commuting be reimbursed?",
+        "exzh": "通勤费用能报销吗？",
+        "ipa": "/kəˈmjut/",
+        "audio": "media/words/ep81/commute.mp3",
+        "ex_audio": "media/words/ep81/commute_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "reimburse",
+        "pos": "v.",
+        "zh": "报销；偿还",
+        "ex": "Travel expenses will be reimbursed.",
+        "exzh": "差旅费会报销。",
+        "ipa": "/ˌriɪmˈbɝs/",
+        "audio": "media/words/ep81/reimburse.mp3",
+        "ex_audio": "media/words/ep81/reimburse_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "law firm",
+        "pos": "n.",
+        "zh": "律师事务所",
+        "ex": "She works at a law firm downtown.",
+        "exzh": "她在市中心的一家律师事务所工作。",
+        "ipa": "/lɔ fɝm/",
+        "audio": "media/words/ep81/law-firm.mp3",
+        "ex_audio": "media/words/ep81/law-firm_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "real estate",
+        "pos": "n.",
+        "zh": "房地产；不动产",
+        "ex": "He works at a real estate agency.",
+        "exzh": "他在一家房地产中介工作。",
+        "ipa": "/ril ɪˈsteɪt/",
+        "audio": "media/words/ep81/real-estate.mp3",
+        "ex_audio": "media/words/ep81/real-estate_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "layover",
+        "pos": "n.",
+        "zh": "中途停留；转机等候",
+        "ex": "I have a long layover in Springfield.",
+        "exzh": "我在 Springfield 要停留很长时间。",
+        "ipa": "/ˈleɪˌoʊvɚ/",
+        "audio": "media/words/ep81/layover.mp3",
+        "ex_audio": "media/words/ep81/layover_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "recommendation",
+        "pos": "n.",
+        "zh": "推荐；建议",
+        "ex": "Thanks for the recommendation.",
+        "exzh": "谢谢你的推荐。",
+        "ipa": "/ˌrɛkəmənˈdeɪʃən/",
+        "audio": "media/words/ep81/recommendation.mp3",
+        "ex_audio": "media/words/ep81/recommendation_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "crew",
+        "pos": "n.",
+        "zh": "机组人员；全体工作人员",
+        "ex": "My crew is lining up to go through security.",
+        "exzh": "我的机组人员在排队过安检。",
+        "ipa": "/kru/",
+        "audio": "media/words/ep81/crew.mp3",
+        "ex_audio": "media/words/ep81/crew_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "line up",
+        "pos": "phr.",
+        "zh": "排队；排成一行",
+        "ex": "Passengers lined up at the gate.",
+        "exzh": "乘客们在登机口排队。",
+        "ipa": "/laɪn ʌp/",
+        "audio": "media/words/ep81/line-up.mp3",
+        "ex_audio": "media/words/ep81/line-up_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "baggage handler",
+        "pos": "n.",
+        "zh": "行李搬运员",
+        "ex": "The baggage handlers loaded the suitcases.",
+        "exzh": "行李搬运员把行李箱装上了飞机。",
+        "ipa": "/ˈbæɡədʒ ˈhændlɚ/",
+        "audio": "media/words/ep81/baggage-handler.mp3",
+        "ex_audio": "media/words/ep81/baggage-handler_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "sightseeing",
+        "pos": "n.",
+        "zh": "观光；游览",
+        "ex": "We went sightseeing in the city.",
+        "exzh": "我们在城里观光了。",
+        "ipa": "/ˈsaɪtˈsiɪŋ/",
+        "audio": "media/words/ep81/sightseeing.mp3",
+        "ex_audio": "media/words/ep81/sightseeing_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "checkpoint",
+        "pos": "n.",
+        "zh": "检查站；关卡",
+        "ex": "Please go through the security checkpoint.",
+        "exzh": "请通过安检口。",
+        "ipa": "/ˈtʃɛkˌpɔɪnt/",
+        "audio": "media/words/ep81/checkpoint.mp3",
+        "ex_audio": "media/words/ep81/checkpoint_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "closure",
+        "pos": "n.",
+        "zh": "关闭；封闭",
+        "ex": "The proposed closure of Main Street will be discussed.",
+        "exzh": "会讨论关闭 Main Street 的提案。",
+        "ipa": "/ˈkloʊʒɚ/",
+        "audio": "media/words/ep81/closure.mp3",
+        "ex_audio": "media/words/ep81/closure_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "representative",
+        "pos": "n.",
+        "zh": "代表；代理人",
+        "ex": "As government representatives, we have a responsibility.",
+        "exzh": "作为政府代表，我们有责任。",
+        "ipa": "/ˌrɛprəˈzɛntətɪv/",
+        "audio": "media/words/ep81/representative.mp3",
+        "ex_audio": "media/words/ep81/representative_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "input",
+        "pos": "n.",
+        "zh": "意见；建议；输入",
+        "ex": "We need input from all high-ranking officials.",
+        "exzh": "我们需要所有高级官员的意见。",
+        "ipa": "/ˈɪnˌpʊt/",
+        "audio": "media/words/ep81/input.mp3",
+        "ex_audio": "media/words/ep81/input_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "go over",
+        "pos": "phr.",
+        "zh": "仔细查看；过一遍",
+        "ex": "Tonight we'll go over the budget figures.",
+        "exzh": "今晚我们过一遍预算数字。",
+        "ipa": "/ɡoʊ ˈoʊvɚ/",
+        "audio": "media/words/ep81/go-over.mp3",
+        "ex_audio": "media/words/ep81/go-over_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "handout",
+        "pos": "n.",
+        "zh": "讲义；分发的资料",
+        "ex": "The handouts are on the table by the door.",
+        "exzh": "讲义放在门边的桌子上。",
+        "ipa": "/ˈhænˌdaʊt/",
+        "audio": "media/words/ep81/handout.mp3",
+        "ex_audio": "media/words/ep81/handout_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "imply",
+        "pos": "v.",
+        "zh": "暗示；意味着",
+        "ex": "What does the speaker imply?",
+        "exzh": "说话人暗示了什么？",
+        "ipa": "/ˌɪmˈplaɪ/",
+        "audio": "media/words/ep81/imply.mp3",
+        "ex_audio": "media/words/ep81/imply_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "rendering",
+        "pos": "n.",
+        "zh": "效果图；表现；演奏",
+        "ex": "They looked at some architectural renderings.",
+        "exzh": "他们看了一些建筑效果图。",
+        "ipa": "/ˈrɛndɚɪŋ/",
+        "audio": "media/words/ep81/rendering.mp3",
+        "ex_audio": "media/words/ep81/rendering_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "reliable",
+        "pos": "adj.",
+        "zh": "可靠的；可信赖的",
+        "ex": "Do you know of any reliable window washers?",
+        "exzh": "你知道有什么可靠的擦窗工吗？",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "audio": "media/words/ep81/reliable.mp3",
+        "ex_audio": "media/words/ep81/reliable_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "go out of business",
+        "pos": "phr.",
+        "zh": "倒闭；停业",
+        "ex": "It seems the company has gone out of business.",
+        "exzh": "那家公司好像倒闭了。",
+        "ipa": "/ɡoʊ aʊt əv ˈbɪznəs/",
+        "audio": "media/words/ep81/go-out-of-business.mp3",
+        "ex_audio": "media/words/ep81/go-out-of-business_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "kick up",
+        "pos": "phr.",
+        "zh": "扬起；激起",
+        "ex": "The construction has kicked up a lot of dust.",
+        "exzh": "施工扬起了很多灰尘。",
+        "ipa": "/kɪk ʌp/",
+        "audio": "media/words/ep81/kick-up.mp3",
+        "ex_audio": "media/words/ep81/kick-up_ex.mp3",
+        "highlight": true,
+        "review": true
+      },
+      {
+        "word": "disappointed",
+        "pos": "adj.",
+        "zh": "失望的；遗憾的",
+        "ex": "He is disappointed to learn the news.",
+        "exzh": "他听到这个消息很失望。",
+        "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+        "audio": "media/words/ep81/disappointed.mp3",
+        "ex_audio": "media/words/ep81/disappointed_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "disclose",
+        "pos": "v.",
+        "zh": "透露；公开",
+        "ex": "He cannot disclose a confidential source.",
+        "exzh": "他不能透露机密消息来源。",
+        "ipa": "/dɪsˈkloʊz/",
+        "audio": "media/words/ep81/disclose.mp3",
+        "ex_audio": "media/words/ep81/disclose_ex.mp3",
+        "highlight": false,
+        "review": true
+      },
+      {
+        "word": "get in touch with",
+        "pos": "phr.",
+        "zh": "与……联系",
+        "ex": "I'll get in touch with him right away.",
+        "exzh": "我马上联系他。",
+        "ipa": "/ɡɛt ɪn tʌtʃ wɪð/",
+        "audio": "media/words/ep81/get-in-touch-with.mp3",
+        "ex_audio": "media/words/ep81/get-in-touch-with_ex.mp3",
+        "highlight": false,
+        "review": true
+      }
+    ]
+  },
+  {
     "number": 80,
     "theme": "错题薄弱项专题⑪：Part 4 两组逐句精听 · Test 3 Part 4 加练 · Part 7 点评重做",
     "date": "2026-12-01",
@@ -641,6 +1706,7 @@
       }
     },
     "poster": "media/ep80_cover.png",
+    "a4_pdf": "media/ep80_a4.pdf",
     "theme_ja": "苦手分野特集⑪：Part 4 の2セットを1文ずつ精聴 · Test 3 Part 4 の追加練習 · Part 7 レビューのやり直し",
     "words": [
       {

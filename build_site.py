@@ -406,7 +406,7 @@ def build_metadata(src):
                 copy_if_changed(cover, MEDIA / f"ep{n}_cover.png")
                 ep["poster"] = f"media/ep{n}_cover.png"
             a4 = src / f"ep{n}_a4.pdf"
-            if a4.exists():
+            if a4.exists() and int(n) >= 80:  # 3-page commute sheet format starts at ep80
                 copy_if_changed(a4, MEDIA / f"ep{n}_a4.pdf")
                 ep["a4_pdf"] = f"media/ep{n}_a4.pdf"
             ep["languages"]["zh"] = {
@@ -826,7 +826,7 @@ def render_episode(e, prev_e, next_e, lang="zh"):
     else:
         review = ""
     a4_path = MEDIA / f"ep{n}_a4.pdf"
-    if a4_path.exists():
+    if a4_path.exists() and int(n) >= 80:  # only the 3-page sheets (ep80+) get this button
         a4_href = f"media/ep{n}_a4.pdf"
         a4_label = "🧾 通勤用 A4（3ページ：単語・文法・読解）" if is_ja else "🧾 通勤三页 A4（单词 + 语法 + 阅读）"
         a4_btn = f'\n  <a class="btn ghost" href="{E(a4_href)}" target="_blank" rel="noopener">{a4_label}</a>'
