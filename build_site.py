@@ -405,6 +405,10 @@ def build_metadata(src):
             if cover.exists():
                 copy_if_changed(cover, MEDIA / f"ep{n}_cover.png")
                 ep["poster"] = f"media/ep{n}_cover.png"
+            a4 = src / f"ep{n}_a4.pdf"
+            if a4.exists():
+                copy_if_changed(a4, MEDIA / f"ep{n}_a4.pdf")
+                ep["a4_pdf"] = f"media/ep{n}_a4.pdf"
             ep["languages"]["zh"] = {
                 "label": "中文版",
                 "page": f"ep{n}.html",
@@ -821,6 +825,13 @@ def render_episode(e, prev_e, next_e, lang="zh"):
         review = f'<section class="card"><h2>本期复习 10 词</h2><ul class="words">{rw}</ul></section>'
     else:
         review = ""
+    a4_path = MEDIA / f"ep{n}_a4.pdf"
+    if a4_path.exists():
+        a4_href = f"media/ep{n}_a4.pdf"
+        a4_label = "🧾 通勤用 A4（3ページ：単語・文法・読解）" if is_ja else "🧾 通勤三页 A4（单词 + 语法 + 阅读）"
+        a4_btn = f'\n  <a class="btn ghost" href="{E(a4_href)}" target="_blank" rel="noopener">{a4_label}</a>'
+    else:
+        a4_btn = ""
     poster = f' poster="{E(poster_path)}"' if poster_path else ""
     nav = '<div class="nav">'
     if is_ja:
@@ -857,13 +868,13 @@ def render_episode(e, prev_e, next_e, lang="zh"):
 </ul></section>
 <section class="card sideact">
   <a class="btn" href="{E(pdf)}" target="_blank" rel="noopener">{pdf_label}</a>
-  <a class="btn ghost" href="{E(video)}" download>{dl_label}</a>
+  <a class="btn ghost" href="{E(video)}" download>{dl_label}</a>{a4_btn}
 </section>
 </div></aside>
 {review}
 <section class="card mainact">
   <a class="btn" href="{E(pdf)}" target="_blank" rel="noopener">{pdf_label}</a>
-  <a class="btn ghost" href="{E(video)}" download>{dl_label}</a>
+  <a class="btn ghost" href="{E(video)}" download>{dl_label}</a>{a4_btn}
 </section>
 {nav}
 </main>
